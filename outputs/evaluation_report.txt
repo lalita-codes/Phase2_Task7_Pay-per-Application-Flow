@@ -1,0 +1,12 @@
+============================================================
+TASK 7 - MATCHING TUNE EVALUATION REPORT
+============================================================
+
+Accuracy             : 0.0836
+Precision            : 0.0074
+Recall               : 0.8500
+F1 Score             : 0.0146
+False Positive Rate  : 0.9226
+Precision@5          : 0.0080
+Recall@5             : 0.0293
+Coverage             : 1.0000

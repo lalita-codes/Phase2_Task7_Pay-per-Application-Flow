@@ -1,0 +1,201 @@
+job_id,company,job_title,required_skills,minimum_cgpa,experience_required,domain,location
+J0001,Oracle,DevOps Engineer,Docker;React;Excel;Selenium;SQL;AWS,7.78,2,DevOps,Remote
+J0002,Zoho,Frontend Developer,Azure;Pandas;React;Tableau,7.51,1,Frontend,Mysore
+J0003,Freshworks,Cloud Engineer,React;TensorFlow;REST API;Power BI;Excel,8.03,3,DevOps,Remote
+J0004,Oracle,Backend Developer,AWS;React;Selenium;Docker;Machine Learning,7.22,3,Backend,Pune
+J0005,Infosys,Frontend Developer,Spring Boot;Python;JavaScript;MySQL;Testing,7.1,2,Frontend,Hyderabad
+J0006,Microsoft,Data Analyst,Linux;Machine Learning;React;JavaScript;REST API;Node.js,8.35,1,Data Analytics,Bangalore
+J0007,Freshworks,AI Engineer,MySQL;Machine Learning;Power BI;Testing,7.66,1,AI/ML,Chennai
+J0008,Deloitte,Full Stack Developer,Tableau;Node.js;NumPy;Docker;C++;Linux,7.15,3,Full Stack,Hyderabad
+J0009,Accenture,React Developer,Docker;Azure;Node.js;Tableau,6.66,0,Frontend,Chennai
+J0010,Zoho,Java Developer,REST API;AWS;Scikit-learn;Docker,7.81,0,Backend,Remote
+J0011,Flipkart,Full Stack Developer,JavaScript;Java;TensorFlow;React;Node.js,6.8,1,Full Stack,Hyderabad
+J0012,Flipkart,AI Engineer,Node.js;JavaScript;C++;Scikit-learn;Excel;Deep Learning,8.07,1,AI/ML,Hyderabad
+J0013,Wipro,Java Developer,Docker;Java;React;Tableau;Machine Learning;C++,7.3,3,Backend,Remote
+J0014,Capgemini,BI Analyst,NumPy;CSS;Tableau;Django;Node.js;Selenium,7.62,1,Data Analytics,Hyderabad
+J0015,SAP,AI Engineer,Flask;Selenium;Node.js;C++;SQL,7.84,3,AI/ML,Chennai
+J0016,IBM,Java Developer,Spring Boot;Django;Python;AWS;Deep Learning,6.84,2,Backend,Mysore
+J0017,Freshworks,Full Stack Developer,Java;Selenium;Linux;Scikit-learn;NumPy,7.87,1,Full Stack,Remote
+J0018,Wipro,Full Stack Developer,Java;Scikit-learn;Spring Boot;MySQL;Deep Learning;Python,7.19,0,Full Stack,Chennai
+J0019,Razorpay,Frontend Developer,NumPy;Docker;React;JavaScript;AWS,7.02,3,Frontend,Mysore
+J0020,Capgemini,QA Engineer,Node.js;Testing;Flask;JavaScript;Java,7.01,0,Testing,Chennai
+J0021,SAP,Data Analyst,Django;Python;C++;Tableau;Flask,7.04,2,Data Analytics,Bangalore
+J0022,Deloitte,AI Engineer,Tableau;JavaScript;Git;SQL,8.31,3,AI/ML,Mysore
+J0023,Wipro,DevOps Engineer,JavaScript;HTML;React;Selenium,7.92,0,DevOps,Hyderabad
+J0024,Deloitte,Cloud Engineer,Tableau;Docker;Pandas;Python;Power BI,7.87,2,DevOps,Remote
+J0025,Oracle,Java Developer,Django;Machine Learning;Testing;Tableau,8.28,0,Backend,Mysore
+J0026,Oracle,Backend Developer,Testing;Tableau;Flask;MySQL;C++,7.96,1,Backend,Pune
+J0027,Capgemini,BI Analyst,Selenium;Spring Boot;TensorFlow;HTML;React,6.76,1,Data Analytics,Mysore
+J0028,IBM,DevOps Engineer,Git;Testing;JavaScript;Selenium;MySQL,7.36,1,DevOps,Remote
+J0029,Cognizant,Cloud Engineer,React;Docker;SQL;Pandas,7.14,1,DevOps,Remote
+J0030,Microsoft,AI Engineer,Deep Learning;HTML;Docker;Selenium;Linux,8.29,2,AI/ML,Hyderabad
+J0031,IBM,Full Stack Developer,Pandas;Python;AWS;Spring Boot,7.73,1,Full Stack,Mysore
+J0032,Oracle,Data Analyst,C++;Git;AWS;CSS;MySQL,7.5,3,Data Analytics,Remote
+J0033,Amazon,QA Engineer,CSS;MySQL;Pandas;NumPy;Scikit-learn,6.56,0,Testing,Chennai
+J0034,Oracle,Frontend Developer,C++;Pandas;Selenium;HTML,8.23,3,Frontend,Remote
+J0035,Freshworks,Backend Developer,Tableau;AWS;Java;Spring Boot;Docker,8.15,2,Backend,Pune
+J0036,Meesho,DevOps Engineer,SQL;HTML;Testing;Linux;Java;Scikit-learn,7.54,3,DevOps,Remote
+J0037,Meesho,AI Engineer,AWS;Django;Java;NumPy;Deep Learning;HTML,7.3,2,AI/ML,Chennai
+J0038,Cognizant,React Developer,Spring Boot;Selenium;Java;Git;JavaScript,8.31,3,Frontend,Remote
+J0039,Wipro,Frontend Developer,AWS;Node.js;Testing;Git,7.59,3,Frontend,Pune
+J0040,Freshworks,Backend Developer,HTML;Node.js;Testing;Git,8.29,3,Backend,Bangalore
+J0041,Microsoft,Backend Developer,Docker;SQL;C++;Testing;Git;HTML,7.77,0,Backend,Mysore
+J0042,Flipkart,QA Engineer,React;Tableau;Java;AWS;Pandas,8.32,1,Testing,Hyderabad
+J0043,Capgemini,Full Stack Developer,Java;Excel;Deep Learning;REST API;Docker;AWS,8.42,2,Full Stack,Remote
+J0044,Accenture,Data Analyst,Python;Spring Boot;AWS;Machine Learning,6.52,3,Data Analytics,Pune
+J0045,Infosys,Cloud Engineer,NumPy;Node.js;Flask;CSS,7.41,3,DevOps,Bangalore
+J0046,Infosys,DevOps Engineer,Machine Learning;Spring Boot;Django;React;NumPy;Java,6.87,0,DevOps,Remote
+J0047,TCS,Backend Developer,Flask;Node.js;Linux;Spring Boot,7.1,0,Backend,Bangalore
+J0048,Zoho,ML Intern,Flask;Deep Learning;Spring Boot;Git,7.9,1,AI/ML,Pune
+J0049,Amazon,QA Engineer,AWS;Deep Learning;TensorFlow;Power BI,8.3,0,Testing,Pune
+J0050,Meesho,Full Stack Developer,CSS;MySQL;SQL;Git;REST API,7.05,3,Full Stack,Mysore
+J0051,IBM,Data Analyst,Node.js;Docker;Django;JavaScript,8.47,3,Data Analytics,Remote
+J0052,Deloitte,Automation Tester,REST API;TensorFlow;Machine Learning;JavaScript;Node.js;Spring Boot,7.21,1,Testing,Mysore
+J0053,Razorpay,Cloud Engineer,Azure;Pandas;Testing;Spring Boot;Scikit-learn,7.92,1,DevOps,Bangalore
+J0054,Infosys,AI Engineer,Azure;SQL;Docker;NumPy;Selenium;Spring Boot,8.5,3,AI/ML,Bangalore
+J0055,Amazon,Backend Developer,Django;NumPy;Git;Deep Learning,7.01,0,Backend,Chennai
+J0056,Swiggy,Java Developer,SQL;Flask;TensorFlow;Tableau,7.95,0,Backend,Hyderabad
+J0057,Microsoft,BI Analyst,CSS;Selenium;Azure;Java;Django;MySQL,7.46,3,Data Analytics,Mysore
+J0058,Freshworks,Java Developer,Java;Linux;JavaScript;Deep Learning;Node.js;Docker,7.86,0,Backend,Hyderabad
+J0059,Microsoft,Cloud Engineer,MySQL;Machine Learning;Linux;Python,7.18,3,DevOps,Remote
+J0060,Cognizant,Cloud Engineer,Spring Boot;SQL;REST API;Azure,8.0,2,DevOps,Remote
+J0061,SAP,AI Engineer,CSS;Testing;Scikit-learn;Power BI,7.4,2,AI/ML,Hyderabad
+J0062,Deloitte,DevOps Engineer,Power BI;Azure;Java;AWS,6.9,0,DevOps,Pune
+J0063,Infosys,Cloud Engineer,MySQL;NumPy;TensorFlow;CSS;Docker;JavaScript,7.12,2,DevOps,Hyderabad
+J0064,Accenture,Full Stack Developer,Docker;Java;HTML;Tableau,7.93,0,Full Stack,Bangalore
+J0065,TCS,Backend Developer,HTML;Testing;Java;SQL;JavaScript,8.03,2,Backend,Bangalore
+J0066,Deloitte,DevOps Engineer,NumPy;Deep Learning;Machine Learning;React;TensorFlow,8.05,0,DevOps,Chennai
+J0067,Cognizant,BI Analyst,Python;Spring Boot;React;JavaScript,6.7,2,Data Analytics,Mysore
+J0068,SAP,Backend Developer,Azure;Deep Learning;Node.js;Scikit-learn;Pandas;C++,7.12,2,Backend,Mysore
+J0069,TCS,Frontend Developer,CSS;Testing;Flask;Java,6.71,0,Frontend,Bangalore
+J0070,Flipkart,Frontend Developer,Spring Boot;Testing;Node.js;Django;Git;Azure,7.39,2,Frontend,Chennai
+J0071,IBM,Backend Developer,Node.js;MySQL;C++;Linux;Azure,8.34,3,Backend,Bangalore
+J0072,Deloitte,React Developer,Scikit-learn;MySQL;REST API;Testing;Spring Boot,7.02,2,Frontend,Pune
+J0073,Microsoft,BI Analyst,CSS;Python;C++;SQL;Power BI,7.46,1,Data Analytics,Chennai
+J0074,Amazon,Full Stack Developer,SQL;Tableau;Linux;Git;Azure;Selenium,7.15,0,Full Stack,Chennai
+J0075,Freshworks,Cloud Engineer,Excel;Scikit-learn;Spring Boot;Testing;React;Pandas,8.45,3,DevOps,Bangalore
+J0076,IBM,Java Developer,Node.js;Azure;TensorFlow;React;Git,6.97,0,Backend,Remote
+J0077,Razorpay,QA Engineer,Spring Boot;HTML;TensorFlow;React;SQL;Testing,6.85,3,Testing,Bangalore
+J0078,Accenture,Cloud Engineer,CSS;Django;Flask;Java;C++,6.94,1,DevOps,Mysore
+J0079,Infosys,Full Stack Developer,MySQL;HTML;React;Deep Learning;Tableau;Spring Boot,7.66,1,Full Stack,Hyderabad
+J0080,Microsoft,Automation Tester,Azure;Flask;Deep Learning;Excel;Git;Power BI,8.48,0,Testing,Mysore
+J0081,Flipkart,DevOps Engineer,Java;Power BI;Testing;React;Python,7.91,2,DevOps,Bangalore
+J0082,Deloitte,Full Stack Developer,Excel;Git;Node.js;Tableau,7.75,3,Full Stack,Pune
+J0083,Zoho,Frontend Developer,Pandas;CSS;MySQL;NumPy;React;Tableau,8.19,2,Frontend,Pune
+J0084,Deloitte,Data Analyst,Python;C++;Django;MySQL,7.94,3,Data Analytics,Remote
+J0085,Capgemini,Frontend Developer,Django;Azure;Excel;REST API,7.41,3,Frontend,Mysore
+J0086,Freshworks,BI Analyst,Linux;HTML;Tableau;Power BI;Scikit-learn;Pandas,7.35,0,Data Analytics,Mysore
+J0087,Oracle,React Developer,Selenium;React;Node.js;Power BI;Java,8.46,3,Frontend,Remote
+J0088,Accenture,Java Developer,C++;MySQL;Docker;REST API;JavaScript;AWS,8.06,3,Backend,Mysore
+J0089,Swiggy,ML Intern,CSS;Django;Docker;Flask,8.42,0,AI/ML,Remote
+J0090,Meesho,Automation Tester,Java;Testing;TensorFlow;React;AWS;Python,7.44,3,Testing,Mysore
+J0091,Microsoft,Automation Tester,Azure;Deep Learning;Pandas;Java;Git,8.35,2,Testing,Remote
+J0092,SAP,Full Stack Developer,CSS;Node.js;Pandas;Testing;Java;Flask,8.48,0,Full Stack,Chennai
+J0093,Wipro,Frontend Developer,C++;REST API;Azure;Machine Learning;Linux;MySQL,7.73,2,Frontend,Chennai
+J0094,Accenture,ML Intern,Docker;MySQL;Flask;HTML;Power BI;Pandas,7.02,1,AI/ML,Pune
+J0095,Swiggy,Data Analyst,C++;MySQL;Spring Boot;Selenium;Linux,6.81,3,Data Analytics,Pune
+J0096,Flipkart,Full Stack Developer,HTML;Docker;Django;Pandas;NumPy;Node.js,7.97,2,Full Stack,Bangalore
+J0097,SAP,QA Engineer,Pandas;HTML;Tableau;CSS,7.1,1,Testing,Pune
+J0098,Flipkart,Automation Tester,MySQL;JavaScript;REST API;Excel;Python,7.08,3,Testing,Pune
+J0099,Microsoft,QA Engineer,Selenium;React;Django;Power BI,8.41,3,Testing,Mysore
+J0100,SAP,Automation Tester,Machine Learning;Azure;SQL;Django;Node.js,7.28,1,Testing,Remote
+J0101,IBM,Automation Tester,Git;Pandas;TensorFlow;React;Python;Flask,6.52,0,Testing,Bangalore
+J0102,Accenture,Frontend Developer,HTML;Power BI;Scikit-learn;Docker;Deep Learning;Machine Learning,6.89,0,Frontend,Mysore
+J0103,TCS,ML Intern,Django;SQL;Git;Testing;C++;Spring Boot,6.76,1,AI/ML,Bangalore
+J0104,Cognizant,Automation Tester,HTML;Flask;Selenium;C++;Django,7.41,2,Testing,Pune
+J0105,Microsoft,Automation Tester,AWS;C++;Machine Learning;Java,7.27,2,Testing,Bangalore
+J0106,SAP,Backend Developer,C++;CSS;Selenium;NumPy;Spring Boot,7.29,3,Backend,Bangalore
+J0107,Meesho,BI Analyst,Spring Boot;Django;SQL;Selenium,7.38,2,Data Analytics,Bangalore
+J0108,Wipro,ML Intern,Docker;Machine Learning;AWS;HTML;Python;CSS,6.8,0,AI/ML,Bangalore
+J0109,Flipkart,Automation Tester,Git;TensorFlow;Testing;Tableau,7.65,3,Testing,Pune
+J0110,Flipkart,Frontend Developer,Scikit-learn;Python;Tableau;Git;AWS;CSS,6.74,2,Frontend,Chennai
+J0111,Deloitte,Automation Tester,Django;C++;Power BI;React,8.21,2,Testing,Bangalore
+J0112,Freshworks,Software Engineer,NumPy;Pandas;React;Java;Tableau;Flask,6.88,3,Full Stack,Bangalore
+J0113,Amazon,Automation Tester,Testing;Django;HTML;Docker,6.88,0,Testing,Hyderabad
+J0114,Oracle,AI Engineer,C++;Azure;React;Django;Deep Learning,7.5,3,AI/ML,Bangalore
+J0115,Microsoft,ML Intern,Azure;Docker;Java;Tableau;SQL,6.92,3,AI/ML,Remote
+J0116,Meesho,Full Stack Developer,Node.js;Scikit-learn;C++;Java;Docker;MySQL,7.48,0,Full Stack,Pune
+J0117,TCS,DevOps Engineer,Django;MySQL;Python;Pandas;Selenium;Java,8.31,0,DevOps,Pune
+J0118,Cognizant,DevOps Engineer,SQL;CSS;Spring Boot;Azure,7.73,0,DevOps,Hyderabad
+J0119,Microsoft,React Developer,SQL;Flask;Node.js;React;MySQL,7.14,1,Frontend,Bangalore
+J0120,Cognizant,Cloud Engineer,SQL;Machine Learning;MySQL;AWS,7.33,2,DevOps,Mysore
+J0121,Freshworks,Data Analyst,Java;MySQL;SQL;Azure;Django;Spring Boot,7.25,1,Data Analytics,Bangalore
+J0122,Wipro,Frontend Developer,Pandas;Selenium;C++;Git,7.8,2,Frontend,Pune
+J0123,Razorpay,QA Engineer,MySQL;Django;Machine Learning;JavaScript,7.4,1,Testing,Hyderabad
+J0124,TCS,DevOps Engineer,CSS;Spring Boot;C++;Django;Azure;Deep Learning,7.2,0,DevOps,Mysore
+J0125,IBM,Data Analyst,SQL;Spring Boot;Power BI;AWS;React;JavaScript,6.94,1,Data Analytics,Chennai
+J0126,IBM,ML Intern,Flask;REST API;Selenium;CSS,7.5,1,AI/ML,Remote
+J0127,TCS,AI Engineer,NumPy;Excel;Machine Learning;TensorFlow;Spring Boot,8.11,3,AI/ML,Bangalore
+J0128,TCS,ML Intern,Azure;Python;CSS;JavaScript,6.73,1,AI/ML,Remote
+J0129,Microsoft,React Developer,Docker;Flask;Testing;TensorFlow,6.96,0,Frontend,Chennai
+J0130,Accenture,Data Analyst,Excel;REST API;NumPy;Tableau;Scikit-learn;C++,7.44,3,Data Analytics,Bangalore
+J0131,Capgemini,Frontend Developer,HTML;Pandas;Tableau;Power BI;MySQL;Selenium,7.94,2,Frontend,Chennai
+J0132,Microsoft,Data Analyst,Git;Node.js;Java;Machine Learning,6.77,3,Data Analytics,Pune
+J0133,Cognizant,React Developer,Testing;Deep Learning;Spring Boot;Pandas,8.08,1,Frontend,Mysore
+J0134,Oracle,DevOps Engineer,REST API;JavaScript;CSS;NumPy;Node.js,7.45,3,DevOps,Chennai
+J0135,Zoho,ML Intern,TensorFlow;Excel;Node.js;Scikit-learn,8.28,1,AI/ML,Mysore
+J0136,Zoho,ML Intern,CSS;Docker;AWS;JavaScript,6.57,3,AI/ML,Pune
+J0137,Accenture,Software Engineer,Scikit-learn;C++;React;AWS;Python,7.89,3,Full Stack,Hyderabad
+J0138,Amazon,BI Analyst,Django;C++;Python;CSS,7.84,1,Data Analytics,Remote
+J0139,Infosys,React Developer,AWS;MySQL;REST API;Git;Tableau,6.87,2,Frontend,Remote
+J0140,Infosys,Frontend Developer,Testing;Git;TensorFlow;JavaScript;Java,7.09,2,Frontend,Remote
+J0141,Meesho,DevOps Engineer,C++;Spring Boot;TensorFlow;Docker;Java;JavaScript,8.39,2,DevOps,Bangalore
+J0142,Flipkart,AI Engineer,Spring Boot;Java;Power BI;Pandas;Django,7.62,0,AI/ML,Mysore
+J0143,IBM,QA Engineer,Scikit-learn;React;SQL;Django;CSS,7.97,1,Testing,Remote
+J0144,Oracle,Software Engineer,Testing;Machine Learning;JavaScript;Flask;Excel,7.05,0,Full Stack,Chennai
+J0145,Freshworks,Java Developer,JavaScript;Linux;SQL;CSS;Git;React,7.86,2,Backend,Pune
+J0146,Amazon,DevOps Engineer,Testing;HTML;C++;Tableau,8.3,2,DevOps,Bangalore
+J0147,Cognizant,AI Engineer,Git;MySQL;CSS;REST API,6.91,0,AI/ML,Chennai
+J0148,Meesho,Frontend Developer,Power BI;Excel;HTML;Docker;Django,6.54,1,Frontend,Bangalore
+J0149,Oracle,AI Engineer,Node.js;TensorFlow;Django;Azure;CSS,7.69,3,AI/ML,Pune
+J0150,Capgemini,Java Developer,Azure;Machine Learning;Scikit-learn;CSS,7.24,2,Backend,Bangalore
+J0151,Amazon,BI Analyst,Pandas;Spring Boot;Selenium;Git;React,7.07,1,Data Analytics,Remote
+J0152,Capgemini,QA Engineer,SQL;Java;TensorFlow;Node.js,6.75,2,Testing,Chennai
+J0153,IBM,Data Analyst,TensorFlow;Power BI;MySQL;Testing;HTML;React,8.45,2,Data Analytics,Bangalore
+J0154,Flipkart,AI Engineer,HTML;Selenium;TensorFlow;MySQL,6.51,2,AI/ML,Remote
+J0155,Deloitte,Automation Tester,AWS;Node.js;Flask;MySQL;Azure,7.63,3,Testing,Chennai
+J0156,Accenture,Automation Tester,MySQL;Flask;React;SQL,7.12,3,Testing,Mysore
+J0157,Oracle,Software Engineer,C++;TensorFlow;Java;Spring Boot;Django,6.89,1,Full Stack,Chennai
+J0158,Infosys,Data Analyst,REST API;HTML;Flask;Selenium;C++;JavaScript,7.29,3,Data Analytics,Chennai
+J0159,Swiggy,DevOps Engineer,Power BI;Tableau;MySQL;Git;Excel;Selenium,7.27,0,DevOps,Chennai
+J0160,Amazon,Java Developer,REST API;React;C++;NumPy;Docker,8.28,3,Backend,Pune
+J0161,Cognizant,Java Developer,Testing;Excel;MySQL;Linux;Node.js;Spring Boot,6.67,1,Backend,Chennai
+J0162,Swiggy,React Developer,Selenium;Node.js;AWS;Tableau,6.68,3,Frontend,Remote
+J0163,Zoho,Backend Developer,HTML;Git;Node.js;AWS;MySQL;NumPy,6.87,3,Backend,Chennai
+J0164,Razorpay,DevOps Engineer,Linux;Node.js;Deep Learning;CSS;React,7.98,1,DevOps,Bangalore
+J0165,Infosys,Full Stack Developer,Deep Learning;Django;Linux;CSS;SQL,7.81,2,Full Stack,Pune
+J0166,Razorpay,Data Analyst,SQL;AWS;Machine Learning;CSS,8.49,0,Data Analytics,Mysore
+J0167,Amazon,Automation Tester,Excel;REST API;Machine Learning;Django;Flask;CSS,8.45,0,Testing,Chennai
+J0168,Infosys,Cloud Engineer,Node.js;Java;MySQL;TensorFlow,7.42,1,DevOps,Chennai
+J0169,TCS,BI Analyst,Excel;Django;Selenium;Power BI;Java,7.08,0,Data Analytics,Mysore
+J0170,Cognizant,Data Analyst,AWS;Pandas;React;TensorFlow;Linux;Flask,8.1,2,Data Analytics,Remote
+J0171,Amazon,QA Engineer,Node.js;Power BI;Linux;MySQL;Python;REST API,7.54,2,Testing,Pune
+J0172,Microsoft,Frontend Developer,NumPy;MySQL;JavaScript;Scikit-learn,8.16,0,Frontend,Pune
+J0173,Wipro,Frontend Developer,Selenium;Python;CSS;Power BI,7.12,2,Frontend,Hyderabad
+J0174,Freshworks,Software Engineer,Git;Deep Learning;Python;Docker,8.13,1,Full Stack,Hyderabad
+J0175,Capgemini,Full Stack Developer,MySQL;NumPy;C++;Excel;Git,8.03,0,Full Stack,Bangalore
+J0176,Razorpay,AI Engineer,NumPy;SQL;Java;Azure,7.82,0,AI/ML,Pune
+J0177,SAP,ML Intern,Deep Learning;Flask;Python;AWS,6.69,0,AI/ML,Mysore
+J0178,IBM,Data Analyst,Power BI;Python;C++;MySQL;Docker;Machine Learning,8.4,2,Data Analytics,Chennai
+J0179,Swiggy,Data Analyst,Node.js;C++;SQL;Linux;Selenium;AWS,6.53,1,Data Analytics,Remote
+J0180,Deloitte,Data Analyst,Python;Docker;SQL;NumPy;JavaScript;Git,7.45,1,Data Analytics,Pune
+J0181,Accenture,QA Engineer,Tableau;Excel;NumPy;JavaScript;Scikit-learn,7.32,2,Testing,Bangalore
+J0182,Accenture,Frontend Developer,AWS;Power BI;Git;Deep Learning;React,7.94,0,Frontend,Chennai
+J0183,Accenture,React Developer,HTML;Spring Boot;Docker;Deep Learning;Flask,8.45,3,Frontend,Hyderabad
+J0184,Zoho,Cloud Engineer,NumPy;REST API;C++;Testing;Linux,8.1,2,DevOps,Hyderabad
+J0185,Razorpay,ML Intern,HTML;JavaScript;Flask;C++;SQL,6.79,3,AI/ML,Remote
+J0186,Accenture,DevOps Engineer,Power BI;NumPy;TensorFlow;Spring Boot,8.19,3,DevOps,Bangalore
+J0187,Zoho,BI Analyst,AWS;Git;Node.js;Machine Learning;Azure,8.1,3,Data Analytics,Chennai
+J0188,Flipkart,React Developer,Machine Learning;MySQL;AWS;HTML;SQL;Azure,7.0,3,Frontend,Hyderabad
+J0189,Capgemini,QA Engineer,Docker;Java;Linux;C++,7.5,0,Testing,Hyderabad
+J0190,Microsoft,Frontend Developer,Spring Boot;SQL;AWS;C++;Flask,8.0,3,Frontend,Pune
+J0191,Deloitte,BI Analyst,JavaScript;Machine Learning;React;TensorFlow;Azure,8.22,0,Data Analytics,Bangalore
+J0192,Accenture,React Developer,TensorFlow;REST API;Tableau;HTML;Java,6.57,2,Frontend,Remote
+J0193,Razorpay,BI Analyst,Deep Learning;Git;Tableau;CSS,8.03,3,Data Analytics,Remote
+J0194,Meesho,Cloud Engineer,React;REST API;Pandas;JavaScript;Java,7.28,3,DevOps,Mysore
+J0195,Amazon,React Developer,Java;Python;Node.js;MySQL;Linux,7.23,0,Frontend,Remote
+J0196,Flipkart,Backend Developer,Power BI;Excel;Java;Flask;Scikit-learn,7.0,2,Backend,Mysore
+J0197,Wipro,AI Engineer,TensorFlow;Pandas;Python;React,7.15,3,AI/ML,Remote
+J0198,Zoho,Software Engineer,Python;Git;CSS;Node.js;TensorFlow,7.26,3,Full Stack,Chennai
+J0199,Accenture,Cloud Engineer,Git;Flask;NumPy;TensorFlow,7.49,2,DevOps,Hyderabad
+J0200,Deloitte,Cloud Engineer,NumPy;CSS;Django;REST API;Azure,6.65,1,DevOps,Chennai

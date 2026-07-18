@@ -1,0 +1,144 @@
+2026-07-18 17:18:57,904 - ERROR - Column validation failed: Missing columns: {'student_id', 'skills'}
+2026-07-18 19:01:38,776 - INFO - ============================================================
+2026-07-18 19:01:38,776 - INFO - Validation Pipeline Started
+2026-07-18 19:01:38,776 - INFO - Starting recommendation validation...
+2026-07-18 19:01:39,256 - INFO - Recommendation validation completed.
+2026-07-18 19:01:39,257 - INFO - Saving validation report...
+2026-07-18 19:01:39,263 - INFO - Validation report saved.
+2026-07-18 19:01:39,263 - INFO - Creating validation summary...
+2026-07-18 19:01:39,265 - INFO - Validation summary saved.
+2026-07-18 19:01:39,268 - INFO - Validation Pipeline Completed
+2026-07-18 19:01:39,268 - INFO - ============================================================
+2026-07-18 19:34:05,108 - INFO - ============================================================
+2026-07-18 19:34:05,108 - INFO - Validation Pipeline Started
+2026-07-18 19:34:05,108 - INFO - Starting recommendation validation...
+2026-07-18 19:34:05,544 - INFO - Recommendation validation completed.
+2026-07-18 19:34:05,544 - INFO - Saving validation report...
+2026-07-18 19:34:05,551 - INFO - Validation report saved.
+2026-07-18 19:34:05,551 - INFO - Creating validation summary...
+2026-07-18 19:34:05,552 - INFO - Validation summary saved.
+2026-07-18 19:34:05,553 - INFO - Validation Pipeline Completed
+2026-07-18 19:34:05,553 - INFO - ============================================================
+2026-07-18 19:42:27,293 - INFO - ============================================================
+2026-07-18 19:42:27,293 - INFO - Validation Pipeline Started
+2026-07-18 19:42:27,293 - INFO - Starting recommendation validation...
+2026-07-18 19:42:27,744 - INFO - Recommendation validation completed.
+2026-07-18 19:42:27,744 - INFO - Saving validation report...
+2026-07-18 19:42:27,750 - INFO - Validation report saved.
+2026-07-18 19:42:27,750 - INFO - Creating validation summary...
+2026-07-18 19:42:27,751 - INFO - Validation summary saved.
+2026-07-18 19:42:27,751 - INFO - Validation Pipeline Completed
+2026-07-18 19:42:27,751 - INFO - ============================================================
+2026-07-18 19:56:03,960 - INFO - ============================================================
+2026-07-18 19:56:03,960 - INFO - Validation Pipeline Started
+2026-07-18 19:56:03,960 - INFO - Starting recommendation validation...
+2026-07-18 19:56:04,442 - INFO - Recommendation validation completed.
+2026-07-18 19:56:04,442 - INFO - Saving validation report...
+2026-07-18 19:56:04,448 - INFO - Validation report saved.
+2026-07-18 19:56:04,448 - INFO - Creating validation summary...
+2026-07-18 19:56:04,450 - INFO - Validation summary saved.
+2026-07-18 19:56:04,450 - INFO - Validation Pipeline Completed
+2026-07-18 19:56:04,450 - INFO - ============================================================
+2026-07-18 20:02:12,993 - INFO - ============================================================
+2026-07-18 20:02:12,994 - INFO - Validation Pipeline Started
+2026-07-18 20:02:12,994 - INFO - Starting recommendation validation...
+2026-07-18 20:02:13,344 - INFO - Recommendation validation completed.
+2026-07-18 20:02:13,344 - INFO - Saving validation report...
+2026-07-18 20:02:13,350 - INFO - Validation report saved.
+2026-07-18 20:02:13,350 - INFO - Creating validation summary...
+2026-07-18 20:02:13,353 - INFO - Validation summary saved.
+2026-07-18 20:02:13,353 - INFO - Validation Pipeline Completed
+2026-07-18 20:02:13,353 - INFO - ============================================================
+2026-07-18 20:29:39,612 - INFO - ============================================================
+2026-07-18 20:29:39,612 - INFO - Validation Pipeline Started
+2026-07-18 20:29:39,612 - INFO - Starting recommendation validation...
+2026-07-18 20:29:39,888 - INFO - Recommendation validation completed.
+2026-07-18 20:29:39,888 - INFO - Saving validation report...
+2026-07-18 20:29:39,892 - INFO - Validation report saved.
+2026-07-18 20:29:39,893 - INFO - Creating validation summary...
+2026-07-18 20:29:39,893 - INFO - Validation summary saved.
+2026-07-18 20:29:39,893 - INFO - Validation Pipeline Completed
+2026-07-18 20:29:39,893 - INFO - ============================================================
+2026-07-18 20:43:52,996 - INFO - ============================================================
+2026-07-18 20:43:52,996 - INFO - Validation Pipeline Started
+2026-07-18 20:43:52,996 - INFO - Starting recommendation validation...
+2026-07-18 20:43:53,296 - INFO - Recommendation validation completed.
+2026-07-18 20:43:53,296 - INFO - Saving validation report...
+2026-07-18 20:43:53,301 - INFO - Validation report saved.
+2026-07-18 20:43:53,301 - INFO - Creating validation summary...
+2026-07-18 20:43:53,302 - INFO - Validation summary saved.
+2026-07-18 20:43:53,302 - INFO - Validation Pipeline Completed
+2026-07-18 20:43:53,302 - INFO - ============================================================
+2026-07-18 20:56:19,397 - INFO - ============================================================
+2026-07-18 20:56:19,397 - INFO - Validation Pipeline Started
+2026-07-18 20:56:19,397 - INFO - Starting recommendation validation...
+2026-07-18 20:56:19,690 - INFO - Recommendation validation completed.
+2026-07-18 20:56:19,690 - INFO - Saving validation report...
+2026-07-18 20:56:19,695 - INFO - Validation report saved.
+2026-07-18 20:56:19,695 - INFO - Creating validation summary...
+2026-07-18 20:56:19,696 - INFO - Validation summary saved.
+2026-07-18 20:56:19,696 - INFO - Validation Pipeline Completed
+2026-07-18 20:56:19,696 - INFO - ============================================================
+2026-07-18 23:37:41,616 - INFO - ============================================================
+2026-07-18 23:37:41,616 - INFO - Validation Pipeline Started
+2026-07-18 23:37:41,616 - INFO - Starting recommendation validation...
+2026-07-18 23:37:41,895 - INFO - Recommendation validation completed.
+2026-07-18 23:37:41,896 - INFO - Saving validation report...
+2026-07-18 23:37:41,900 - INFO - Validation report saved.
+2026-07-18 23:37:41,900 - INFO - Creating validation summary...
+2026-07-18 23:37:41,901 - INFO - Validation summary saved.
+2026-07-18 23:37:41,901 - INFO - Validation Pipeline Completed
+2026-07-18 23:37:41,901 - INFO - ============================================================
+2026-07-19 00:23:19,908 - INFO - ============================================================
+2026-07-19 00:23:19,909 - INFO - Validation Pipeline Started
+2026-07-19 00:23:19,909 - INFO - Starting recommendation validation...
+2026-07-19 00:23:20,228 - INFO - Recommendation validation completed.
+2026-07-19 00:23:20,229 - INFO - Saving validation report...
+2026-07-19 00:23:20,235 - INFO - Validation report saved.
+2026-07-19 00:23:20,235 - INFO - Creating validation summary...
+2026-07-19 00:23:20,236 - INFO - Validation summary saved.
+2026-07-19 00:23:20,236 - INFO - Validation Pipeline Completed
+2026-07-19 00:23:20,236 - INFO - ============================================================
+2026-07-19 00:35:41,413 - INFO - ============================================================
+2026-07-19 00:35:41,413 - INFO - Validation Pipeline Started
+2026-07-19 00:35:41,413 - INFO - Starting recommendation validation...
+2026-07-19 00:35:41,703 - INFO - Recommendation validation completed.
+2026-07-19 00:35:41,703 - INFO - Saving validation report...
+2026-07-19 00:35:41,708 - INFO - Validation report saved.
+2026-07-19 00:35:41,708 - INFO - Creating validation summary...
+2026-07-19 00:35:41,709 - INFO - Validation summary saved.
+2026-07-19 00:35:41,709 - INFO - Validation Pipeline Completed
+2026-07-19 00:35:41,709 - INFO - ============================================================
+2026-07-19 01:11:48,498 - ERROR - Column validation failed: Missing columns: {'student_id', 'skills'}
+2026-07-19 01:13:39,979 - INFO - ============================================================
+2026-07-19 01:13:39,979 - INFO - Validation Pipeline Started
+2026-07-19 01:13:39,979 - INFO - Starting recommendation validation...
+2026-07-19 01:13:40,265 - INFO - Recommendation validation completed.
+2026-07-19 01:13:40,265 - INFO - Saving validation report...
+2026-07-19 01:13:40,270 - INFO - Validation report saved.
+2026-07-19 01:13:40,271 - INFO - Creating validation summary...
+2026-07-19 01:13:40,272 - INFO - Validation summary saved.
+2026-07-19 01:13:40,272 - INFO - Validation Pipeline Completed
+2026-07-19 01:13:40,272 - INFO - ============================================================
+2026-07-19 01:19:28,430 - ERROR - Column validation failed: Missing columns: {'student_id', 'skills'}
+2026-07-19 01:21:08,035 - INFO - ============================================================
+2026-07-19 01:21:08,035 - INFO - Validation Pipeline Started
+2026-07-19 01:21:08,035 - INFO - Starting recommendation validation...
+2026-07-19 01:21:08,319 - INFO - Recommendation validation completed.
+2026-07-19 01:21:08,320 - INFO - Saving validation report...
+2026-07-19 01:21:08,325 - INFO - Validation report saved.
+2026-07-19 01:21:08,325 - INFO - Creating validation summary...
+2026-07-19 01:21:08,327 - INFO - Validation summary saved.
+2026-07-19 01:21:08,327 - INFO - Validation Pipeline Completed
+2026-07-19 01:21:08,327 - INFO - ============================================================
+2026-07-19 01:32:23,657 - INFO - ============================================================
+2026-07-19 01:32:23,657 - INFO - Validation Pipeline Started
+2026-07-19 01:32:23,657 - INFO - Starting recommendation validation...
+2026-07-19 01:32:23,940 - INFO - Recommendation validation completed.
+2026-07-19 01:32:23,940 - INFO - Saving validation report...
+2026-07-19 01:32:23,945 - INFO - Validation report saved.
+2026-07-19 01:32:23,945 - INFO - Creating validation summary...
+2026-07-19 01:32:23,946 - INFO - Validation summary saved.
+2026-07-19 01:32:23,946 - INFO - Validation Pipeline Completed
+2026-07-19 01:32:23,946 - INFO - ============================================================
+2026-07-19 01:38:10,197 - ERROR - Column validation failed: Missing columns: {'skills', 'student_id'}

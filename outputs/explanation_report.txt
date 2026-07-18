@@ -1,0 +1,20 @@
+============================================================
+TASK 7 - RECOMMENDATION EXPLANATION
+============================================================
+
+Student ID : S0156
+Student Name : Kiran_156
+
+Recommended Job : J0067
+Job Title : BI Analyst
+
+Final Match Score : 75.36%
+
+Strong overall match (75.36%).
+
+5 out of 5 required skills matched (100.00%).
+
+Experience below job requirement (1 years < 2 years).
+
+
+============================================================

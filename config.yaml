@@ -1,0 +1,109 @@
+# ==========================================================
+# Task 7 - Pay-per-Application Matching Tune
+# Configuration File
+# ==========================================================
+
+
+# Dataset paths
+
+data:
+
+  raw_dir: "data/raw"
+
+  processed_dir: "data/processed"
+
+  students_file: "students.csv"
+
+  jobs_file: "jobs.csv"
+
+  applications_file: "applications.csv"
+
+
+
+# Model storage
+
+models:
+
+  directory: "models"
+
+  vectorizer: "tfidf_vectorizer.pkl"
+
+  matching_model: "matching_model.pkl"
+
+  scaler: "scaler.pkl"
+
+  threshold: "threshold.pkl"
+
+
+
+# Output files
+
+outputs:
+
+  directory: "outputs"
+
+  recommendations: "recommendations.csv"
+
+  baseline_results: "baseline_results.csv"
+
+  tuned_results: "tuned_results.csv"
+
+  metrics: "metrics.json"
+
+  evaluation_report: "evaluation_report.txt"
+
+  classification_report: "classification_report.txt"
+
+  confusion_matrix: "confusion_matrix.png"
+
+  precision_recall_curve: "precision_recall_curve.png"
+
+  score_distribution: "match_score_distribution.png"
+
+  coverage_report: "coverage_report.csv"
+
+  demo_output: "demo_output.json"
+
+
+
+# Logging
+
+logs:
+
+  directory: "logs"
+
+  experiment_log: "experiment_log.txt"
+
+  training_log: "training_log.txt"
+
+  demo_log: "demo_run_log.txt"
+
+
+
+# Matching parameters
+
+matching:
+
+  top_k: 5
+
+  skill_weight: 0.6
+
+  score_weight: 0.3
+
+  experience_weight: 0.1
+
+
+
+# Payment settings
+
+payment:
+
+  application_fee: 100
+
+
+
+# Threshold
+
+threshold:
+
+  default_value: 0.5

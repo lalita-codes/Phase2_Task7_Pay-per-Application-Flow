@@ -1,0 +1,6 @@
+{
+    "student_id": "S0156",
+    "job_id": "J0067",
+    "match_score": 75.36,
+    "explanation": "============================================================\nTASK 7 - RECOMMENDATION EXPLANATION\n============================================================\n\nStudent ID : S0156\nStudent Name : Kiran_156\n\nRecommended Job : J0067\nJob Title : BI Analyst\n\nFinal Match Score : 75.36%\n\nStrong overall match (75.36%).\n\n5 out of 5 required skills matched (100.00%).\n\nExperience below job requirement (1 years < 2 years).\n\n\n============================================================"
+}

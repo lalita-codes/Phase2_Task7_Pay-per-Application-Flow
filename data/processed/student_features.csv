@@ -1,0 +1,501 @@
+student_id,student_name,degree,branch,cgpa,skills,experience_years,preferred_domain,location,skills_clean,skill_count
+S0001,Neha_1,BE,CSE,8.95,Scikit-learn;MySQL;Docker;SQL,0,DevOps,Pune,scikit learn mysql docker sql,5
+S0002,Asha_2,BE,CSE,7.22,Spring Boot;Python;React;NumPy;Git;Django,3,Data Analytics,Pune,spring boot python react numpy git django,7
+S0003,Rohan_3,MCA,CSE,9.0,Git;Excel;TensorFlow;Machine Learning,1,Data Analytics,Chennai,git excel tensorflow machine learning,5
+S0004,Rahul_4,BE,IT,6.82,Spring Boot;Machine Learning;Azure;Java;Docker,3,DevOps,Bangalore,spring boot machine learning azure java docker,7
+S0005,Ananya_5,BE,ECE,7.47,Spring Boot;Testing;REST API;Power BI;Node.js;NumPy,0,AI/ML,Remote,spring boot testing rest api power bi node js numpy,10
+S0006,Arun_6,MCA,CSE,9.32,Tableau;Machine Learning;HTML;Django,2,Data Analytics,Chennai,tableau machine learning html django,5
+S0007,Vijay_7,BTech,EEE,7.38,Django;C++;Spring Boot;Selenium;Pandas;React,1,Data Analytics,Pune,django c spring boot selenium pandas react,7
+S0008,Ananya_8,MCA,EEE,8.77,Flask;TensorFlow;Linux;AWS,0,Data Analytics,Bangalore,flask tensorflow linux aws,4
+S0009,Vijay_9,MTech,AIML,6.72,Testing;Git;TensorFlow;NumPy;Django;CSS,3,Testing,Pune,testing git tensorflow numpy django css,6
+S0010,Priya_10,MCA,ISE,7.31,React;Machine Learning;Docker;Node.js;Excel;Linux,3,Backend,Hyderabad,react machine learning docker node js excel linux,8
+S0011,Priya_11,MTech,CSE,8.99,MySQL;Django;Pandas;Azure,3,DevOps,Bangalore,mysql django pandas azure,4
+S0012,Ananya_12,MTech,ECE,9.79,Machine Learning;React;REST API;Python;Flask;Docker,0,Testing,Mysore,machine learning react rest api python flask docker,8
+S0013,Sneha_13,MCA,CSE,7.47,HTML;Python;Docker;Testing,2,DevOps,Hyderabad,html python docker testing,4
+S0014,Meera_14,BE,EEE,7.48,JavaScript;Spring Boot;NumPy;MySQL;Power BI;AWS,1,DevOps,Mysore,javascript spring boot numpy mysql power bi aws,8
+S0015,Asha_15,MCA,IT,6.56,Testing;Linux;Azure;Deep Learning;Scikit-learn,0,Data Analytics,Mysore,testing linux azure deep learning scikit learn,7
+S0016,Rahul_16,BE,EEE,8.1,AWS;React;MySQL;Flask,3,DevOps,Hyderabad,aws react mysql flask,4
+S0017,Sneha_17,MTech,ISE,9.57,Git;NumPy;Selenium;Deep Learning;Tableau;Flask,2,Frontend,Mysore,git numpy selenium deep learning tableau flask,7
+S0018,Kiran_18,BE,ISE,7.24,Python;Node.js;React;Scikit-learn;C++,0,Data Analytics,Bangalore,python node js react scikit learn c,7
+S0019,Asha_19,MCA,CSE,8.2,Flask;CSS;NumPy;React;MySQL,3,Data Analytics,Pune,flask css numpy react mysql,5
+S0020,Ananya_20,BTech,CSE,6.82,Power BI;Excel;HTML;REST API;Docker,0,Testing,Remote,power bi excel html rest api docker,7
+S0021,Neha_21,BE,CSE,7.83,Azure;REST API;SQL;Scikit-learn;NumPy,1,DevOps,Pune,azure rest api sql scikit learn numpy,7
+S0022,Priya_22,MTech,ISE,7.42,REST API;Selenium;C++;HTML,0,AI/ML,Remote,rest api selenium c html,5
+S0023,Meera_23,BE,CSE,9.56,Pandas;Excel;CSS;NumPy,3,AI/ML,Hyderabad,pandas excel css numpy,4
+S0024,Ananya_24,BE,IT,7.38,Deep Learning;Excel;Git;Docker;Azure,3,Data Analytics,Hyderabad,deep learning excel git docker azure,6
+S0025,Sneha_25,BTech,CSE,8.41,Java;Docker;TensorFlow;Selenium;Linux;Node.js,3,DevOps,Mysore,java docker tensorflow selenium linux node js,7
+S0026,Priya_26,BE,ECE,6.76,C++;Spring Boot;Flask;REST API,1,Frontend,Bangalore,c spring boot flask rest api,6
+S0027,Rohan_27,BTech,ECE,8.46,C++;Excel;Flask;Node.js;Linux;JavaScript,2,Backend,Hyderabad,c excel flask node js linux javascript,7
+S0028,Neha_28,MCA,ISE,7.38,Flask;Django;Deep Learning;HTML,2,Full Stack,Bangalore,flask django deep learning html,5
+S0029,Asha_29,MTech,ECE,9.79,C++;React;NumPy;JavaScript,2,Data Analytics,Chennai,c react numpy javascript,4
+S0030,Rahul_30,BTech,AIML,7.44,Linux;React;Git;Deep Learning;Spring Boot,0,Testing,Mysore,linux react git deep learning spring boot,7
+S0031,Sneha_31,BE,ISE,7.37,Docker;React;MySQL;Machine Learning,2,DevOps,Hyderabad,docker react mysql machine learning,5
+S0032,Akash_32,MCA,ISE,8.77,JavaScript;CSS;Machine Learning;Testing;Selenium,0,AI/ML,Remote,javascript css machine learning testing selenium,6
+S0033,Ananya_33,MCA,CSE,6.51,Django;Machine Learning;Pandas;Docker,3,DevOps,Remote,django machine learning pandas docker,5
+S0034,Ananya_34,BE,CSE,6.75,Testing;MySQL;React;Java;Power BI;Node.js,1,Frontend,Hyderabad,testing mysql react java power bi node js,8
+S0035,Asha_35,MCA,AIML,9.47,Testing;Power BI;NumPy;Flask,1,Testing,Bangalore,testing power bi numpy flask,5
+S0036,Vijay_36,MTech,ECE,8.97,REST API;Pandas;Azure;Testing,3,AI/ML,Hyderabad,rest api pandas azure testing,5
+S0037,Akash_37,MCA,IT,9.15,Azure;Scikit-learn;Machine Learning;Pandas;Selenium;Git,0,Frontend,Bangalore,azure scikit learn machine learning pandas selenium git,8
+S0038,Kiran_38,BTech,ISE,9.19,Power BI;Deep Learning;Linux;Azure;REST API,1,Data Analytics,Bangalore,power bi deep learning linux azure rest api,8
+S0039,Neha_39,BTech,IT,7.58,AWS;Machine Learning;Power BI;Django,3,Testing,Mysore,aws machine learning power bi django,6
+S0040,Vijay_40,BE,CSE,9.39,Pandas;Node.js;Machine Learning;Java;SQL,3,Backend,Remote,pandas node js machine learning java sql,7
+S0041,Vijay_41,MTech,ECE,9.75,Tableau;Testing;Node.js;NumPy,2,AI/ML,Remote,tableau testing node js numpy,5
+S0042,Ananya_42,BE,ECE,9.55,Flask;Docker;Testing;REST API;Selenium;NumPy,2,Frontend,Bangalore,flask docker testing rest api selenium numpy,7
+S0043,Neha_43,MCA,ECE,7.54,Docker;Testing;Deep Learning;JavaScript,2,Testing,Pune,docker testing deep learning javascript,5
+S0044,Vijay_44,MTech,EEE,7.48,NumPy;Excel;Flask;Tableau,1,DevOps,Mysore,numpy excel flask tableau,4
+S0045,Sneha_45,MTech,ECE,9.25,Deep Learning;NumPy;Excel;Azure;Node.js,2,Frontend,Pune,deep learning numpy excel azure node js,7
+S0046,Kiran_46,BTech,ECE,8.06,Pandas;Flask;C++;Deep Learning;JavaScript;Testing,2,AI/ML,Hyderabad,pandas flask c deep learning javascript testing,7
+S0047,Neha_47,MCA,ISE,9.16,Python;Java;Scikit-learn;CSS,0,Frontend,Pune,python java scikit learn css,5
+S0048,Neha_48,BTech,EEE,8.8,Tableau;Scikit-learn;MySQL;Django;Git,0,Full Stack,Bangalore,tableau scikit learn mysql django git,6
+S0049,Ananya_49,BTech,ISE,9.15,JavaScript;HTML;Java;React;Scikit-learn;SQL,3,Data Analytics,Pune,javascript html java react scikit learn sql,7
+S0050,Neha_50,MCA,IT,8.52,Testing;JavaScript;Excel;Linux;React;HTML,1,Testing,Pune,testing javascript excel linux react html,6
+S0051,Kiran_51,MCA,ISE,9.27,AWS;JavaScript;CSS;Django;Scikit-learn,2,Frontend,Bangalore,aws javascript css django scikit learn,6
+S0052,Akash_52,MCA,ISE,7.4,Testing;React;C++;MySQL;Scikit-learn,3,Testing,Hyderabad,testing react c mysql scikit learn,6
+S0053,Akash_53,BTech,CSE,7.87,React;HTML;Excel;Java;NumPy,3,Frontend,Mysore,react html excel java numpy,5
+S0054,Akash_54,BE,ECE,7.76,Power BI;Deep Learning;AWS;Tableau,3,DevOps,Remote,power bi deep learning aws tableau,6
+S0055,Akash_55,BTech,IT,7.22,CSS;Python;Tableau;TensorFlow;Flask,3,Testing,Hyderabad,css python tableau tensorflow flask,5
+S0056,Kiran_56,BTech,ECE,8.26,Node.js;Flask;Python;C++;Django,3,Data Analytics,Pune,node js flask python c django,6
+S0057,Priya_57,BE,AIML,7.75,HTML;TensorFlow;AWS;Testing,3,Backend,Pune,html tensorflow aws testing,4
+S0058,Sneha_58,BE,IT,6.56,Java;Power BI;Scikit-learn;Django;C++;AWS,0,Full Stack,Bangalore,java power bi scikit learn django c aws,8
+S0059,Arun_59,BTech,CSE,8.55,MySQL;CSS;Flask;SQL,1,Frontend,Remote,mysql css flask sql,4
+S0060,Sneha_60,MCA,ISE,8.5,Git;SQL;AWS;Linux;Pandas;Deep Learning,0,DevOps,Bangalore,git sql aws linux pandas deep learning,7
+S0061,Sneha_61,MTech,IT,9.61,C++;Node.js;Git;Linux,1,AI/ML,Remote,c node js git linux,5
+S0062,Sneha_62,BE,ECE,9.08,React;Excel;Flask;Power BI;C++,2,AI/ML,Pune,react excel flask power bi c,6
+S0063,Kiran_63,BE,IT,9.67,Testing;Linux;HTML;Git;MySQL;Excel,1,Testing,Mysore,testing linux html git mysql excel,6
+S0064,Neha_64,MCA,ECE,9.17,AWS;CSS;HTML;Excel;Docker;Node.js,2,Backend,Hyderabad,aws css html excel docker node js,7
+S0065,Rahul_65,MCA,IT,7.3,Node.js;Spring Boot;Flask;Tableau;TensorFlow,0,Frontend,Chennai,node js spring boot flask tableau tensorflow,7
+S0066,Priya_66,MTech,ISE,7.67,TensorFlow;Machine Learning;Testing;Spring Boot;Git,2,DevOps,Bangalore,tensorflow machine learning testing spring boot git,7
+S0067,Meera_67,BTech,CSE,7.3,CSS;React;AWS;Scikit-learn;Git,3,Testing,Remote,css react aws scikit learn git,6
+S0068,Kiran_68,MTech,CSE,6.81,Tableau;Git;Scikit-learn;Deep Learning,2,Frontend,Mysore,tableau git scikit learn deep learning,6
+S0069,Meera_69,MCA,IT,9.79,TensorFlow;Power BI;Git;HTML;Machine Learning;Deep Learning,2,Data Analytics,Bangalore,tensorflow power bi git html machine learning deep learning,9
+S0070,Akash_70,BTech,AIML,6.89,AWS;Git;Pandas;NumPy;Linux;Docker,3,Backend,Remote,aws git pandas numpy linux docker,6
+S0071,Rohan_71,MCA,CSE,9.25,Scikit-learn;Power BI;Pandas;Deep Learning;Python,1,Backend,Bangalore,scikit learn power bi pandas deep learning python,8
+S0072,Asha_72,MCA,EEE,9.62,REST API;AWS;CSS;SQL;Python;Node.js,2,Frontend,Pune,rest api aws css sql python node js,8
+S0073,Kiran_73,MCA,ISE,9.69,REST API;CSS;SQL;Linux;C++,3,Frontend,Bangalore,rest api css sql linux c,6
+S0074,Rohan_74,BE,ISE,6.99,Deep Learning;C++;Scikit-learn;SQL;React;AWS,3,DevOps,Mysore,deep learning c scikit learn sql react aws,8
+S0075,Rohan_75,BTech,ECE,7.76,Deep Learning;REST API;Node.js;Excel;Spring Boot,0,DevOps,Remote,deep learning rest api node js excel spring boot,9
+S0076,Rahul_76,BTech,EEE,7.2,C++;Pandas;Scikit-learn;Testing;React;Selenium,1,AI/ML,Pune,c pandas scikit learn testing react selenium,7
+S0077,Kiran_77,MTech,AIML,6.61,Git;Deep Learning;REST API;HTML;C++,1,Backend,Remote,git deep learning rest api html c,7
+S0078,Rohan_78,BTech,IT,6.88,Django;MySQL;Selenium;Machine Learning,1,AI/ML,Bangalore,django mysql selenium machine learning,5
+S0079,Priya_79,MCA,ECE,8.97,Selenium;Deep Learning;HTML;SQL;REST API;Git,2,Testing,Pune,selenium deep learning html sql rest api git,8
+S0080,Sneha_80,MTech,IT,6.77,Testing;Excel;Docker;TensorFlow,2,AI/ML,Bangalore,testing excel docker tensorflow,4
+S0081,Arun_81,BE,EEE,9.21,Java;AWS;Testing;Pandas;CSS;JavaScript,3,Backend,Hyderabad,java aws testing pandas css javascript,6
+S0082,Rohan_82,MTech,EEE,9.19,CSS;Power BI;Excel;TensorFlow,2,Testing,Bangalore,css power bi excel tensorflow,5
+S0083,Priya_83,MCA,IT,8.79,Flask;Tableau;Linux;AWS;React,0,Frontend,Bangalore,flask tableau linux aws react,5
+S0084,Vijay_84,MCA,AIML,6.88,REST API;JavaScript;Linux;Python;Flask,3,Frontend,Bangalore,rest api javascript linux python flask,6
+S0085,Arun_85,MCA,ECE,9.0,HTML;AWS;Java;NumPy;Machine Learning;React,1,Backend,Pune,html aws java numpy machine learning react,7
+S0086,Akash_86,MTech,CSE,6.6,Spring Boot;Azure;Scikit-learn;Git;Pandas;Deep Learning,0,DevOps,Pune,spring boot azure scikit learn git pandas deep learning,9
+S0087,Rahul_87,BTech,CSE,8.02,Django;Linux;MySQL;CSS,2,DevOps,Remote,django linux mysql css,4
+S0088,Sneha_88,MTech,IT,9.73,HTML;React;MySQL;Tableau,1,DevOps,Mysore,html react mysql tableau,4
+S0089,Akash_89,BTech,CSE,7.41,TensorFlow;Selenium;Azure;JavaScript;Machine Learning,0,Backend,Remote,tensorflow selenium azure javascript machine learning,6
+S0090,Sneha_90,MTech,ISE,7.97,Power BI;TensorFlow;React;AWS;Tableau,3,Backend,Hyderabad,power bi tensorflow react aws tableau,6
+S0091,Akash_91,BTech,ECE,7.76,Java;TensorFlow;Docker;CSS;Git,3,Frontend,Remote,java tensorflow docker css git,5
+S0092,Neha_92,BTech,IT,9.68,JavaScript;Node.js;TensorFlow;REST API,0,Full Stack,Pune,javascript node js tensorflow rest api,6
+S0093,Rahul_93,MTech,CSE,8.88,REST API;Django;MySQL;C++;CSS,2,Backend,Mysore,rest api django mysql c css,6
+S0094,Akash_94,MTech,EEE,6.77,REST API;Flask;React;Tableau;TensorFlow,3,Full Stack,Mysore,rest api flask react tableau tensorflow,6
+S0095,Asha_95,BE,ISE,8.58,Scikit-learn;Docker;C++;Excel;SQL,0,Frontend,Hyderabad,scikit learn docker c excel sql,6
+S0096,Akash_96,MCA,CSE,6.65,Deep Learning;Power BI;Excel;MySQL,1,DevOps,Pune,deep learning power bi excel mysql,6
+S0097,Rohan_97,BTech,ISE,7.08,REST API;Tableau;Spring Boot;Flask;Scikit-learn;CSS,1,Data Analytics,Pune,rest api tableau spring boot flask scikit learn css,9
+S0098,Neha_98,MCA,IT,7.34,Testing;Azure;HTML;Deep Learning,1,AI/ML,Pune,testing azure html deep learning,5
+S0099,Vijay_99,MCA,EEE,9.67,Machine Learning;HTML;REST API;Deep Learning;NumPy;Tableau,3,AI/ML,Hyderabad,machine learning html rest api deep learning numpy tableau,9
+S0100,Ananya_100,MCA,ECE,7.48,Deep Learning;Python;Linux;Flask;Tableau;Machine Learning,0,DevOps,Remote,deep learning python linux flask tableau machine learning,8
+S0101,Akash_101,BE,ECE,8.96,AWS;Azure;Scikit-learn;Spring Boot;Power BI,1,Testing,Hyderabad,aws azure scikit learn spring boot power bi,8
+S0102,Rohan_102,MCA,EEE,8.99,Flask;Linux;MySQL;Django;SQL;Testing,0,Backend,Pune,flask linux mysql django sql testing,6
+S0103,Asha_103,MCA,EEE,6.93,TensorFlow;Docker;Excel;Pandas;NumPy,1,Full Stack,Mysore,tensorflow docker excel pandas numpy,5
+S0104,Vijay_104,MCA,ISE,7.35,Azure;Deep Learning;Docker;REST API;TensorFlow,0,Frontend,Bangalore,azure deep learning docker rest api tensorflow,7
+S0105,Priya_105,BTech,EEE,8.89,REST API;Azure;React;Power BI;C++,3,AI/ML,Chennai,rest api azure react power bi c,7
+S0106,Meera_106,BE,IT,7.72,Flask;Machine Learning;Node.js;Tableau;Django;Power BI,0,Testing,Hyderabad,flask machine learning node js tableau django power bi,9
+S0107,Kiran_107,BE,ECE,9.42,TensorFlow;Spring Boot;Scikit-learn;Django;C++;Linux,3,Testing,Chennai,tensorflow spring boot scikit learn django c linux,8
+S0108,Neha_108,MTech,CSE,6.96,Deep Learning;CSS;SQL;Scikit-learn,1,Frontend,Pune,deep learning css sql scikit learn,6
+S0109,Vijay_109,MTech,ECE,8.95,Testing;Excel;Django;SQL,3,DevOps,Pune,testing excel django sql,4
+S0110,Sneha_110,BE,EEE,7.72,HTML;Scikit-learn;REST API;Power BI;SQL,2,DevOps,Remote,html scikit learn rest api power bi sql,8
+S0111,Vijay_111,BE,IT,7.41,REST API;Linux;HTML;C++,1,Testing,Remote,rest api linux html c,5
+S0112,Rohan_112,BE,CSE,9.1,MySQL;Azure;Node.js;NumPy,0,Full Stack,Mysore,mysql azure node js numpy,5
+S0113,Arun_113,BTech,ISE,7.58,Azure;Testing;Spring Boot;Python,2,Full Stack,Hyderabad,azure testing spring boot python,5
+S0114,Priya_114,MCA,ISE,6.86,MySQL;Python;Power BI;Azure,1,DevOps,Chennai,mysql python power bi azure,5
+S0115,Asha_115,BTech,AIML,6.67,Excel;JavaScript;SQL;Docker;C++;CSS,3,Full Stack,Chennai,excel javascript sql docker c css,6
+S0116,Meera_116,BE,IT,8.16,Java;Docker;Azure;Flask;JavaScript;Deep Learning,3,Testing,Bangalore,java docker azure flask javascript deep learning,7
+S0117,Asha_117,MTech,IT,7.91,CSS;Git;Selenium;HTML,0,AI/ML,Chennai,css git selenium html,4
+S0118,Rohan_118,BTech,CSE,6.92,Django;Node.js;React;Git;TensorFlow;Tableau,2,Frontend,Mysore,django node js react git tensorflow tableau,7
+S0119,Rohan_119,MTech,CSE,9.12,REST API;Django;Testing;AWS,1,Frontend,Pune,rest api django testing aws,5
+S0120,Arun_120,MTech,AIML,9.23,Excel;Docker;SQL;TensorFlow;Flask,2,Backend,Hyderabad,excel docker sql tensorflow flask,5
+S0121,Neha_121,MTech,CSE,6.8,C++;Excel;SQL;Docker,2,Full Stack,Hyderabad,c excel sql docker,4
+S0122,Meera_122,BE,ECE,9.66,TensorFlow;Flask;SQL;Excel;Power BI;Testing,3,Full Stack,Remote,tensorflow flask sql excel power bi testing,7
+S0123,Asha_123,MCA,ECE,7.53,Node.js;JavaScript;NumPy;MySQL,3,Data Analytics,Bangalore,node js javascript numpy mysql,5
+S0124,Vijay_124,MCA,CSE,9.02,Scikit-learn;Azure;Excel;React;AWS;Spring Boot,0,DevOps,Remote,scikit learn azure excel react aws spring boot,8
+S0125,Akash_125,MCA,CSE,7.1,AWS;Deep Learning;TensorFlow;Power BI;Python;Pandas,1,DevOps,Remote,aws deep learning tensorflow power bi python pandas,8
+S0126,Ananya_126,BE,ISE,8.95,C++;Docker;JavaScript;NumPy,3,Frontend,Pune,c docker javascript numpy,4
+S0127,Vijay_127,BTech,AIML,7.53,AWS;Node.js;Spring Boot;C++;Testing,0,Data Analytics,Hyderabad,aws node js spring boot c testing,7
+S0128,Rohan_128,BE,EEE,6.77,Flask;Excel;CSS;Spring Boot;HTML,3,Backend,Hyderabad,flask excel css spring boot html,6
+S0129,Meera_129,BE,AIML,7.92,Flask;Node.js;CSS;JavaScript;Deep Learning,0,Data Analytics,Pune,flask node js css javascript deep learning,7
+S0130,Rohan_130,BE,CSE,7.17,AWS;MySQL;Machine Learning;Deep Learning,2,AI/ML,Bangalore,aws mysql machine learning deep learning,6
+S0131,Kiran_131,MTech,ISE,6.93,Git;Scikit-learn;JavaScript;React;Flask;Power BI,0,Frontend,Remote,git scikit learn javascript react flask power bi,8
+S0132,Asha_132,MTech,CSE,8.02,REST API;TensorFlow;Node.js;Excel,3,Testing,Remote,rest api tensorflow node js excel,6
+S0133,Ananya_133,MCA,CSE,7.84,Pandas;Azure;Spring Boot;HTML;Linux,2,AI/ML,Pune,pandas azure spring boot html linux,6
+S0134,Rahul_134,BTech,IT,8.44,C++;Tableau;REST API;Deep Learning;Docker;TensorFlow,1,Backend,Hyderabad,c tableau rest api deep learning docker tensorflow,8
+S0135,Rahul_135,BE,ECE,8.18,Power BI;Docker;Linux;Django;MySQL,1,AI/ML,Hyderabad,power bi docker linux django mysql,6
+S0136,Sneha_136,BTech,ISE,8.49,C++;Pandas;AWS;Django;CSS;HTML,3,Testing,Mysore,c pandas aws django css html,6
+S0137,Neha_137,MCA,EEE,7.54,C++;CSS;HTML;Django;Deep Learning,2,DevOps,Bangalore,c css html django deep learning,6
+S0138,Vijay_138,BE,AIML,8.02,Java;Power BI;Linux;Deep Learning,0,Testing,Bangalore,java power bi linux deep learning,6
+S0139,Rohan_139,MTech,IT,8.42,Testing;Java;HTML;Azure;Node.js;Django,1,Backend,Mysore,testing java html azure node js django,7
+S0140,Kiran_140,BTech,CSE,7.99,Git;C++;JavaScript;Django;Pandas,0,Data Analytics,Remote,git c javascript django pandas,5
+S0141,Kiran_141,MTech,ECE,8.23,Power BI;Selenium;Deep Learning;Tableau,3,Full Stack,Chennai,power bi selenium deep learning tableau,6
+S0142,Neha_142,BE,EEE,8.64,TensorFlow;SQL;React;Flask,3,Backend,Chennai,tensorflow sql react flask,4
+S0143,Akash_143,BTech,AIML,6.77,MySQL;Power BI;Deep Learning;Django;Git;Flask,3,Data Analytics,Mysore,mysql power bi deep learning django git flask,8
+S0144,Akash_144,BE,AIML,8.34,Azure;TensorFlow;Linux;MySQL;Flask;Git,0,Testing,Remote,azure tensorflow linux mysql flask git,6
+S0145,Ananya_145,MCA,CSE,7.7,NumPy;TensorFlow;AWS;CSS,1,Data Analytics,Hyderabad,numpy tensorflow aws css,4
+S0146,Priya_146,BE,AIML,9.29,JavaScript;AWS;React;Linux,0,Testing,Chennai,javascript aws react linux,4
+S0147,Rohan_147,BTech,ECE,7.74,Pandas;Linux;Git;AWS,1,Testing,Pune,pandas linux git aws,4
+S0148,Asha_148,MTech,AIML,8.73,HTML;Spring Boot;Deep Learning;AWS,3,Data Analytics,Mysore,html spring boot deep learning aws,6
+S0149,Arun_149,MCA,IT,9.48,Power BI;Flask;Node.js;HTML,3,Full Stack,Chennai,power bi flask node js html,6
+S0150,Ananya_150,MTech,ISE,9.2,MySQL;REST API;Machine Learning;Java;Django;CSS,2,DevOps,Bangalore,mysql rest api machine learning java django css,8
+S0151,Akash_151,BE,AIML,6.78,Machine Learning;HTML;Testing;JavaScript,1,Full Stack,Pune,machine learning html testing javascript,5
+S0152,Rahul_152,BTech,IT,9.42,Excel;Java;Tableau;JavaScript,2,Data Analytics,Pune,excel java tableau javascript,4
+S0153,Rahul_153,MCA,ISE,6.59,Linux;Git;Django;TensorFlow,1,Data Analytics,Bangalore,linux git django tensorflow,4
+S0154,Sneha_154,MTech,EEE,9.24,CSS;HTML;Spring Boot;Python;C++;Linux,2,Data Analytics,Hyderabad,css html spring boot python c linux,7
+S0155,Meera_155,MTech,CSE,9.06,Deep Learning;SQL;Java;Scikit-learn,3,Testing,Mysore,deep learning sql java scikit learn,6
+S0156,Kiran_156,BE,CSE,9.26,Spring Boot;React;Python;Django;JavaScript,1,Testing,Hyderabad,spring boot react python django javascript,6
+S0157,Sneha_157,MTech,CSE,8.53,Node.js;Excel;Pandas;Flask,0,DevOps,Chennai,node js excel pandas flask,5
+S0158,Rahul_158,BE,IT,9.38,Django;Tableau;Power BI;Machine Learning,0,Backend,Bangalore,django tableau power bi machine learning,6
+S0159,Vijay_159,BTech,EEE,8.67,AWS;Node.js;Docker;TensorFlow,1,AI/ML,Chennai,aws node js docker tensorflow,5
+S0160,Meera_160,MCA,EEE,7.08,HTML;Git;CSS;Django;Pandas;MySQL,0,Testing,Pune,html git css django pandas mysql,6
+S0161,Asha_161,MCA,ISE,6.64,Testing;Java;TensorFlow;Selenium,2,DevOps,Pune,testing java tensorflow selenium,4
+S0162,Meera_162,MTech,AIML,6.62,NumPy;Deep Learning;Power BI;AWS;Java;Django,2,Backend,Bangalore,numpy deep learning power bi aws java django,8
+S0163,Vijay_163,MTech,IT,8.95,TensorFlow;Pandas;CSS;Git;Power BI,2,Full Stack,Bangalore,tensorflow pandas css git power bi,6
+S0164,Akash_164,MTech,CSE,7.92,React;Deep Learning;TensorFlow;SQL,0,Backend,Remote,react deep learning tensorflow sql,5
+S0165,Sneha_165,MCA,IT,8.49,Pandas;Git;HTML;Power BI;Java,2,DevOps,Pune,pandas git html power bi java,6
+S0166,Sneha_166,BE,CSE,8.71,Power BI;JavaScript;Azure;Docker;Flask,1,AI/ML,Hyderabad,power bi javascript azure docker flask,6
+S0167,Rohan_167,MTech,CSE,6.92,AWS;Django;Power BI;Tableau,0,DevOps,Hyderabad,aws django power bi tableau,5
+S0168,Neha_168,MTech,AIML,7.73,Node.js;MySQL;JavaScript;Power BI,3,Backend,Remote,node js mysql javascript power bi,6
+S0169,Sneha_169,BTech,CSE,6.59,CSS;JavaScript;Tableau;Selenium,0,Backend,Chennai,css javascript tableau selenium,4
+S0170,Akash_170,MTech,ISE,9.79,Git;Selenium;CSS;NumPy;SQL,1,Full Stack,Bangalore,git selenium css numpy sql,5
+S0171,Kiran_171,BTech,EEE,7.97,Azure;Flask;REST API;TensorFlow,2,Testing,Bangalore,azure flask rest api tensorflow,5
+S0172,Meera_172,MCA,AIML,9.31,Git;Selenium;Django;Pandas;Azure;Power BI,1,AI/ML,Hyderabad,git selenium django pandas azure power bi,7
+S0173,Priya_173,BTech,IT,6.59,Node.js;Power BI;HTML;Azure;React;MySQL,0,AI/ML,Chennai,node js power bi html azure react mysql,8
+S0174,Ananya_174,MTech,ECE,7.86,Linux;Node.js;C++;MySQL;TensorFlow,0,Frontend,Pune,linux node js c mysql tensorflow,6
+S0175,Neha_175,MCA,ISE,9.4,Django;Node.js;Pandas;AWS;MySQL;Excel,0,Full Stack,Bangalore,django node js pandas aws mysql excel,7
+S0176,Meera_176,BTech,AIML,7.04,Selenium;Git;Scikit-learn;Power BI;JavaScript,2,Full Stack,Bangalore,selenium git scikit learn power bi javascript,7
+S0177,Sneha_177,BTech,EEE,9.66,MySQL;Django;Deep Learning;Spring Boot;React,0,DevOps,Remote,mysql django deep learning spring boot react,7
+S0178,Priya_178,BTech,ISE,8.67,Testing;Spring Boot;TensorFlow;Linux;Node.js;Java,0,AI/ML,Bangalore,testing spring boot tensorflow linux node js java,8
+S0179,Neha_179,MCA,EEE,7.2,Excel;Spring Boot;Django;Python;CSS;REST API,2,Testing,Chennai,excel spring boot django python css rest api,8
+S0180,Kiran_180,BTech,EEE,7.84,C++;Git;Java;Pandas;HTML,3,Frontend,Pune,c git java pandas html,5
+S0181,Arun_181,MCA,ECE,6.97,TensorFlow;Docker;REST API;Power BI;Tableau;MySQL,2,DevOps,Mysore,tensorflow docker rest api power bi tableau mysql,8
+S0182,Rahul_182,MCA,ISE,8.04,HTML;Scikit-learn;MySQL;SQL;Java,2,Frontend,Mysore,html scikit learn mysql sql java,6
+S0183,Ananya_183,BTech,ISE,9.18,Docker;TensorFlow;NumPy;AWS;Pandas;CSS,3,Frontend,Chennai,docker tensorflow numpy aws pandas css,6
+S0184,Kiran_184,BE,CSE,9.62,HTML;Scikit-learn;NumPy;Node.js;Power BI;Java,0,Backend,Pune,html scikit learn numpy node js power bi java,9
+S0185,Rohan_185,MTech,AIML,8.27,Excel;MySQL;Testing;Machine Learning,2,Full Stack,Pune,excel mysql testing machine learning,5
+S0186,Vijay_186,BE,IT,6.67,NumPy;Power BI;React;Deep Learning;C++;Tableau,3,Full Stack,Mysore,numpy power bi react deep learning c tableau,8
+S0187,Sneha_187,BE,ISE,9.72,Power BI;Azure;TensorFlow;React;AWS,1,Data Analytics,Mysore,power bi azure tensorflow react aws,6
+S0188,Meera_188,MTech,ECE,6.63,MySQL;Git;TensorFlow;Azure,3,DevOps,Pune,mysql git tensorflow azure,4
+S0189,Priya_189,BTech,AIML,9.57,Pandas;Tableau;Spring Boot;Docker;Linux,2,DevOps,Chennai,pandas tableau spring boot docker linux,6
+S0190,Meera_190,MTech,EEE,8.36,Linux;Python;Power BI;TensorFlow;Flask,0,Frontend,Mysore,linux python power bi tensorflow flask,6
+S0191,Sneha_191,BE,ECE,8.07,Azure;AWS;Node.js;REST API;Scikit-learn;Docker,0,DevOps,Pune,azure aws node js rest api scikit learn docker,9
+S0192,Priya_192,MTech,ISE,9.21,Java;Node.js;Git;SQL,1,AI/ML,Pune,java node js git sql,5
+S0193,Vijay_193,MTech,ISE,7.86,Excel;JavaScript;AWS;Spring Boot,3,Full Stack,Remote,excel javascript aws spring boot,5
+S0194,Akash_194,BE,EEE,6.96,React;TensorFlow;Flask;CSS,3,Backend,Hyderabad,react tensorflow flask css,4
+S0195,Kiran_195,MCA,ECE,7.67,Flask;Django;Azure;Git;Machine Learning;Spring Boot,3,Data Analytics,Hyderabad,flask django azure git machine learning spring boot,8
+S0196,Sneha_196,MCA,ISE,9.61,AWS;Deep Learning;Git;NumPy;CSS,2,Frontend,Chennai,aws deep learning git numpy css,6
+S0197,Meera_197,MCA,AIML,6.9,React;Tableau;Testing;Linux;Power BI;AWS,1,Backend,Bangalore,react tableau testing linux power bi aws,7
+S0198,Sneha_198,BE,AIML,9.55,Machine Learning;Docker;CSS;NumPy;Linux;React,2,DevOps,Remote,machine learning docker css numpy linux react,7
+S0199,Sneha_199,BTech,CSE,8.53,Scikit-learn;Selenium;Java;Flask;JavaScript;Testing,1,AI/ML,Bangalore,scikit learn selenium java flask javascript testing,7
+S0200,Ananya_200,MCA,EEE,8.06,AWS;MySQL;Python;React;Pandas;Excel,3,Frontend,Remote,aws mysql python react pandas excel,6
+S0201,Arun_201,MCA,AIML,7.44,Selenium;AWS;C++;Django,1,DevOps,Remote,selenium aws c django,4
+S0202,Akash_202,BE,ISE,7.88,Selenium;Java;Linux;Tableau,3,Data Analytics,Remote,selenium java linux tableau,4
+S0203,Sneha_203,BE,CSE,7.48,SQL;TensorFlow;Deep Learning;HTML;Django;React,3,Data Analytics,Mysore,sql tensorflow deep learning html django react,7
+S0204,Kiran_204,MCA,ISE,9.17,Pandas;Docker;HTML;Django;Machine Learning,1,AI/ML,Remote,pandas docker html django machine learning,6
+S0205,Vijay_205,MCA,ECE,8.73,Pandas;Spring Boot;REST API;Django,3,Full Stack,Pune,pandas spring boot rest api django,6
+S0206,Meera_206,MCA,CSE,7.82,Pandas;MySQL;CSS;TensorFlow,1,AI/ML,Chennai,pandas mysql css tensorflow,4
+S0207,Ananya_207,BTech,IT,8.99,Deep Learning;Node.js;Docker;Python;Machine Learning,2,Testing,Hyderabad,deep learning node js docker python machine learning,8
+S0208,Asha_208,BE,IT,7.51,Flask;JavaScript;Selenium;Testing;Git,2,Testing,Bangalore,flask javascript selenium testing git,5
+S0209,Neha_209,MCA,AIML,8.53,MySQL;CSS;HTML;Docker,2,Frontend,Remote,mysql css html docker,4
+S0210,Meera_210,MTech,ECE,9.15,AWS;Scikit-learn;Flask;Spring Boot,0,DevOps,Pune,aws scikit learn flask spring boot,6
+S0211,Meera_211,MCA,CSE,9.53,Java;Linux;React;Testing,1,DevOps,Mysore,java linux react testing,4
+S0212,Priya_212,BTech,AIML,9.32,SQL;Flask;NumPy;Git;Node.js,3,AI/ML,Mysore,sql flask numpy git node js,6
+S0213,Kiran_213,BE,IT,6.94,HTML;Node.js;Java;React;Flask,2,Testing,Bangalore,html node js java react flask,6
+S0214,Ananya_214,MCA,CSE,8.96,C++;Java;Excel;Power BI;Git;Selenium,0,AI/ML,Pune,c java excel power bi git selenium,7
+S0215,Asha_215,MCA,IT,7.09,AWS;Django;Docker;Excel,2,Frontend,Pune,aws django docker excel,4
+S0216,Ananya_216,MTech,CSE,8.75,REST API;React;MySQL;Django;Power BI;SQL,1,DevOps,Pune,rest api react mysql django power bi sql,8
+S0217,Meera_217,BTech,EEE,9.73,AWS;Python;Deep Learning;HTML,3,DevOps,Pune,aws python deep learning html,5
+S0218,Arun_218,BTech,IT,7.64,NumPy;Selenium;Testing;Docker;AWS,0,AI/ML,Remote,numpy selenium testing docker aws,5
+S0219,Ananya_219,BE,ISE,7.18,Spring Boot;Java;HTML;Flask,0,Data Analytics,Remote,spring boot java html flask,5
+S0220,Asha_220,MTech,IT,7.27,AWS;REST API;Java;MySQL,2,Data Analytics,Remote,aws rest api java mysql,5
+S0221,Rohan_221,MCA,ECE,8.47,Linux;TensorFlow;Scikit-learn;Deep Learning;MySQL;Flask,1,Frontend,Chennai,linux tensorflow scikit learn deep learning mysql flask,8
+S0222,Sneha_222,BE,ECE,9.63,Selenium;Pandas;Django;Flask;Excel;React,3,AI/ML,Chennai,selenium pandas django flask excel react,6
+S0223,Neha_223,MTech,ECE,7.55,Excel;MySQL;Deep Learning;Tableau;Pandas,3,Data Analytics,Hyderabad,excel mysql deep learning tableau pandas,6
+S0224,Sneha_224,BTech,IT,9.52,Excel;Selenium;React;JavaScript;MySQL;Tableau,1,Backend,Hyderabad,excel selenium react javascript mysql tableau,6
+S0225,Vijay_225,BE,IT,9.3,React;Docker;Linux;NumPy,0,Backend,Pune,react docker linux numpy,4
+S0226,Neha_226,BE,CSE,7.12,Docker;Flask;React;NumPy;CSS;Linux,2,Backend,Bangalore,docker flask react numpy css linux,6
+S0227,Arun_227,BTech,EEE,6.89,Selenium;Scikit-learn;Git;Spring Boot;NumPy,3,Data Analytics,Mysore,selenium scikit learn git spring boot numpy,7
+S0228,Vijay_228,MCA,IT,8.04,Power BI;Deep Learning;Machine Learning;Selenium;JavaScript;CSS,3,AI/ML,Remote,power bi deep learning machine learning selenium javascript css,9
+S0229,Kiran_229,MCA,ISE,7.72,Java;Node.js;REST API;Scikit-learn;Docker,1,AI/ML,Chennai,java node js rest api scikit learn docker,8
+S0230,Meera_230,MTech,AIML,7.0,Scikit-learn;Tableau;Node.js;Linux;CSS,2,Backend,Pune,scikit learn tableau node js linux css,7
+S0231,Akash_231,MTech,IT,7.06,Pandas;MySQL;Docker;React;CSS,1,DevOps,Remote,pandas mysql docker react css,5
+S0232,Asha_232,BE,CSE,9.62,Java;AWS;Python;Excel;MySQL;Django,1,AI/ML,Remote,java aws python excel mysql django,6
+S0233,Priya_233,BE,ISE,8.17,Java;Spring Boot;Django;Flask;Selenium,3,Testing,Pune,java spring boot django flask selenium,6
+S0234,Asha_234,BE,ECE,8.32,Python;JavaScript;Docker;Machine Learning,2,AI/ML,Mysore,python javascript docker machine learning,5
+S0235,Akash_235,MTech,ISE,6.85,JavaScript;MySQL;Scikit-learn;NumPy,2,Full Stack,Chennai,javascript mysql scikit learn numpy,5
+S0236,Sneha_236,MTech,CSE,7.73,HTML;Node.js;Scikit-learn;Git;Deep Learning,0,Testing,Remote,html node js scikit learn git deep learning,8
+S0237,Asha_237,BE,IT,7.75,CSS;Java;Django;Python;Git;Pandas,0,Frontend,Pune,css java django python git pandas,6
+S0238,Neha_238,MCA,ECE,9.73,Testing;JavaScript;Selenium;Java,1,Data Analytics,Remote,testing javascript selenium java,4
+S0239,Rohan_239,MTech,AIML,6.65,Flask;Selenium;Machine Learning;Testing,0,Data Analytics,Chennai,flask selenium machine learning testing,5
+S0240,Asha_240,BTech,ECE,6.98,Linux;Tableau;C++;Deep Learning;Pandas;Node.js,1,DevOps,Pune,linux tableau c deep learning pandas node js,8
+S0241,Neha_241,MCA,IT,8.99,Azure;Git;Docker;C++,2,AI/ML,Bangalore,azure git docker c,4
+S0242,Ananya_242,BTech,CSE,7.62,Spring Boot;Tableau;AWS;TensorFlow;Python;Django,2,Full Stack,Pune,spring boot tableau aws tensorflow python django,7
+S0243,Kiran_243,BTech,AIML,8.33,Excel;Pandas;Flask;Node.js;Tableau,0,Full Stack,Mysore,excel pandas flask node js tableau,6
+S0244,Sneha_244,BTech,EEE,6.74,MySQL;Tableau;Git;Azure;Django,1,Testing,Pune,mysql tableau git azure django,5
+S0245,Vijay_245,MCA,CSE,6.8,HTML;Power BI;AWS;Machine Learning;SQL,1,AI/ML,Hyderabad,html power bi aws machine learning sql,7
+S0246,Ananya_246,MTech,ECE,8.33,SQL;Python;C++;Power BI;React,0,DevOps,Mysore,sql python c power bi react,6
+S0247,Vijay_247,MTech,CSE,7.46,AWS;C++;Docker;Testing;React,1,DevOps,Mysore,aws c docker testing react,5
+S0248,Priya_248,MTech,ISE,6.96,Machine Learning;CSS;MySQL;C++;Pandas,3,Backend,Pune,machine learning css mysql c pandas,6
+S0249,Sneha_249,MTech,CSE,7.69,Docker;Django;CSS;Spring Boot,1,Frontend,Bangalore,docker django css spring boot,5
+S0250,Priya_250,MCA,CSE,9.63,Linux;Spring Boot;Tableau;Azure;REST API,2,Frontend,Chennai,linux spring boot tableau azure rest api,7
+S0251,Ananya_251,BTech,AIML,7.56,NumPy;CSS;TensorFlow;Pandas;Tableau;REST API,2,Testing,Remote,numpy css tensorflow pandas tableau rest api,7
+S0252,Neha_252,MTech,ECE,9.08,Tableau;Machine Learning;Linux;Azure;Power BI,0,DevOps,Hyderabad,tableau machine learning linux azure power bi,7
+S0253,Rohan_253,BTech,EEE,9.03,Docker;HTML;Git;NumPy,3,Full Stack,Chennai,docker html git numpy,4
+S0254,Akash_254,BE,IT,8.72,Django;Deep Learning;Scikit-learn;Machine Learning,1,Testing,Pune,django deep learning scikit learn machine learning,7
+S0255,Ananya_255,BE,IT,9.77,Node.js;Tableau;React;JavaScript;Selenium,3,DevOps,Bangalore,node js tableau react javascript selenium,6
+S0256,Vijay_256,BE,CSE,9.04,Flask;Power BI;Pandas;Django;Spring Boot;Java,3,Full Stack,Chennai,flask power bi pandas django spring boot java,8
+S0257,Ananya_257,BE,CSE,6.83,JavaScript;Docker;React;Node.js,1,Frontend,Chennai,javascript docker react node js,5
+S0258,Ananya_258,MTech,EEE,8.44,MySQL;Power BI;Python;CSS;SQL;Deep Learning,3,AI/ML,Bangalore,mysql power bi python css sql deep learning,8
+S0259,Akash_259,BTech,AIML,7.53,Azure;NumPy;JavaScript;CSS;Power BI,3,AI/ML,Pune,azure numpy javascript css power bi,6
+S0260,Akash_260,MTech,AIML,6.72,Azure;Git;SQL;Python,2,Testing,Bangalore,azure git sql python,4
+S0261,Neha_261,BTech,EEE,7.3,React;Pandas;TensorFlow;Excel,3,Data Analytics,Pune,react pandas tensorflow excel,4
+S0262,Neha_262,BTech,ISE,8.61,Tableau;Python;Docker;Spring Boot;Testing,1,Frontend,Mysore,tableau python docker spring boot testing,6
+S0263,Ananya_263,MTech,CSE,8.83,Machine Learning;AWS;Git;Azure,0,DevOps,Bangalore,machine learning aws git azure,5
+S0264,Meera_264,BTech,AIML,7.58,SQL;Machine Learning;Flask;REST API;CSS,2,DevOps,Pune,sql machine learning flask rest api css,7
+S0265,Rohan_265,MTech,ECE,6.88,REST API;HTML;Spring Boot;Pandas;Linux,2,DevOps,Mysore,rest api html spring boot pandas linux,7
+S0266,Rahul_266,BTech,AIML,6.89,SQL;Pandas;Power BI;Git;MySQL,3,Frontend,Mysore,sql pandas power bi git mysql,6
+S0267,Priya_267,MTech,IT,7.11,React;Git;Django;Pandas;Selenium;Linux,3,Backend,Hyderabad,react git django pandas selenium linux,6
+S0268,Priya_268,MCA,IT,8.54,Python;CSS;MySQL;NumPy;Linux,3,DevOps,Mysore,python css mysql numpy linux,5
+S0269,Neha_269,MTech,IT,8.76,Git;Linux;HTML;CSS;Pandas,0,DevOps,Bangalore,git linux html css pandas,5
+S0270,Arun_270,MCA,CSE,7.41,Deep Learning;Pandas;AWS;HTML;Node.js;Docker,3,DevOps,Mysore,deep learning pandas aws html node js docker,8
+S0271,Rahul_271,BE,AIML,9.06,React;Linux;AWS;Java;Docker,3,DevOps,Hyderabad,react linux aws java docker,5
+S0272,Ananya_272,BE,EEE,9.24,Deep Learning;REST API;Java;HTML,2,Backend,Bangalore,deep learning rest api java html,6
+S0273,Kiran_273,BE,ISE,7.19,Node.js;Git;Power BI;Testing;Spring Boot;Django,3,Data Analytics,Mysore,node js git power bi testing spring boot django,9
+S0274,Priya_274,BTech,ISE,9.16,Power BI;React;Machine Learning;Spring Boot;Testing;Pandas,2,Testing,Chennai,power bi react machine learning spring boot testing pandas,9
+S0275,Sneha_275,MCA,ECE,9.75,Linux;SQL;MySQL;AWS;Azure;Excel,0,Backend,Remote,linux sql mysql aws azure excel,6
+S0276,Priya_276,BTech,ISE,6.98,Linux;Scikit-learn;AWS;Flask;Tableau,3,Data Analytics,Mysore,linux scikit learn aws flask tableau,6
+S0277,Neha_277,MCA,EEE,7.87,C++;Django;Azure;Testing;AWS,0,Frontend,Mysore,c django azure testing aws,5
+S0278,Akash_278,MCA,EEE,9.59,HTML;CSS;TensorFlow;Node.js;Python,0,Testing,Pune,html css tensorflow node js python,6
+S0279,Neha_279,MCA,CSE,9.13,NumPy;Excel;Linux;CSS;Machine Learning,2,Full Stack,Chennai,numpy excel linux css machine learning,6
+S0280,Vijay_280,BTech,ECE,9.31,Testing;Flask;AWS;Java;SQL,3,AI/ML,Bangalore,testing flask aws java sql,5
+S0281,Priya_281,MTech,IT,6.5,NumPy;Git;Selenium;MySQL;Testing,2,Data Analytics,Chennai,numpy git selenium mysql testing,5
+S0282,Rahul_282,MCA,AIML,6.77,Testing;Django;Pandas;Java;Tableau;Selenium,2,Testing,Remote,testing django pandas java tableau selenium,6
+S0283,Arun_283,MTech,EEE,6.8,Python;NumPy;CSS;C++,1,DevOps,Hyderabad,python numpy css c,4
+S0284,Meera_284,MTech,CSE,6.53,Linux;SQL;REST API;Excel;Git,1,Frontend,Bangalore,linux sql rest api excel git,6
+S0285,Arun_285,MTech,CSE,8.91,SQL;TensorFlow;Power BI;Testing,2,Data Analytics,Pune,sql tensorflow power bi testing,5
+S0286,Priya_286,BTech,CSE,8.25,Spring Boot;Django;Pandas;HTML,2,Testing,Hyderabad,spring boot django pandas html,5
+S0287,Neha_287,BTech,IT,8.53,REST API;NumPy;C++;Testing;SQL,1,Full Stack,Bangalore,rest api numpy c testing sql,6
+S0288,Rohan_288,MTech,AIML,9.68,Azure;MySQL;Scikit-learn;Machine Learning;Django,0,Data Analytics,Mysore,azure mysql scikit learn machine learning django,7
+S0289,Rohan_289,MCA,EEE,6.59,Testing;Deep Learning;NumPy;JavaScript;Spring Boot;Linux,1,Testing,Pune,testing deep learning numpy javascript spring boot linux,8
+S0290,Sneha_290,BE,ISE,8.13,Scikit-learn;CSS;Django;Spring Boot,0,DevOps,Bangalore,scikit learn css django spring boot,6
+S0291,Vijay_291,MCA,ISE,7.78,Excel;Power BI;React;Flask;Pandas;AWS,3,Full Stack,Bangalore,excel power bi react flask pandas aws,7
+S0292,Asha_292,BE,CSE,7.37,Selenium;Java;Azure;Tableau,2,Testing,Remote,selenium java azure tableau,4
+S0293,Meera_293,MTech,IT,8.82,Django;React;Spring Boot;MySQL,2,AI/ML,Chennai,django react spring boot mysql,5
+S0294,Rahul_294,BTech,ISE,8.27,Node.js;Django;AWS;Linux;Flask,0,Backend,Remote,node js django aws linux flask,6
+S0295,Ananya_295,BTech,CSE,7.31,SQL;HTML;Spring Boot;Java;Deep Learning,1,AI/ML,Bangalore,sql html spring boot java deep learning,7
+S0296,Akash_296,BTech,EEE,6.54,Power BI;JavaScript;Azure;Linux;Docker,2,Data Analytics,Chennai,power bi javascript azure linux docker,6
+S0297,Priya_297,MCA,EEE,9.43,TensorFlow;Azure;Excel;Machine Learning,0,Backend,Remote,tensorflow azure excel machine learning,5
+S0298,Rohan_298,BE,IT,8.0,Java;CSS;REST API;Node.js;Pandas,2,Data Analytics,Chennai,java css rest api node js pandas,7
+S0299,Rahul_299,BE,ISE,8.94,Java;REST API;Python;Scikit-learn,0,Frontend,Chennai,java rest api python scikit learn,6
+S0300,Ananya_300,BTech,ISE,9.57,React;Azure;Selenium;Git,3,Data Analytics,Chennai,react azure selenium git,4
+S0301,Arun_301,MTech,EEE,7.56,Node.js;Power BI;SQL;JavaScript,0,Data Analytics,Hyderabad,node js power bi sql javascript,6
+S0302,Meera_302,BE,IT,6.73,REST API;Deep Learning;AWS;TensorFlow;C++,3,AI/ML,Chennai,rest api deep learning aws tensorflow c,7
+S0303,Arun_303,MCA,ECE,9.09,Spring Boot;Scikit-learn;HTML;Power BI;Node.js;CSS,1,Testing,Mysore,spring boot scikit learn html power bi node js css,10
+S0304,Arun_304,BTech,CSE,9.58,Scikit-learn;React;Power BI;Django,0,Backend,Bangalore,scikit learn react power bi django,6
+S0305,Neha_305,MTech,EEE,8.9,NumPy;JavaScript;Scikit-learn;Excel,3,AI/ML,Hyderabad,numpy javascript scikit learn excel,5
+S0306,Akash_306,MCA,CSE,6.64,Testing;REST API;JavaScript;Excel,2,Frontend,Remote,testing rest api javascript excel,5
+S0307,Rahul_307,BE,ECE,6.94,C++;Node.js;Java;Excel;Flask,1,Data Analytics,Chennai,c node js java excel flask,6
+S0308,Sneha_308,MCA,IT,8.81,TensorFlow;Selenium;HTML;Machine Learning;Scikit-learn;C++,1,Data Analytics,Mysore,tensorflow selenium html machine learning scikit learn c,8
+S0309,Rahul_309,BTech,CSE,7.04,TensorFlow;Excel;SQL;React;Power BI,1,Frontend,Chennai,tensorflow excel sql react power bi,6
+S0310,Kiran_310,MCA,CSE,6.8,Deep Learning;Linux;Git;REST API;Spring Boot;Java,1,Full Stack,Chennai,deep learning linux git rest api spring boot java,9
+S0311,Priya_311,BE,EEE,7.32,Tableau;JavaScript;Java;Flask;Deep Learning,2,Full Stack,Hyderabad,tableau javascript java flask deep learning,6
+S0312,Asha_312,MTech,IT,8.33,Scikit-learn;SQL;HTML;Testing;Azure;MySQL,0,AI/ML,Bangalore,scikit learn sql html testing azure mysql,7
+S0313,Arun_313,BTech,ISE,9.22,Flask;Django;C++;Node.js;Machine Learning,0,AI/ML,Bangalore,flask django c node js machine learning,7
+S0314,Arun_314,MTech,ISE,6.8,SQL;Java;HTML;Pandas;Selenium,3,Full Stack,Remote,sql java html pandas selenium,5
+S0315,Ananya_315,MTech,CSE,7.76,Pandas;Power BI;NumPy;Selenium;Machine Learning,2,Frontend,Hyderabad,pandas power bi numpy selenium machine learning,7
+S0316,Asha_316,BTech,EEE,7.47,Testing;React;CSS;Java;C++,2,Frontend,Hyderabad,testing react css java c,5
+S0317,Ananya_317,BTech,EEE,9.42,Scikit-learn;Django;Azure;React;REST API;Python,3,Full Stack,Remote,scikit learn django azure react rest api python,8
+S0318,Vijay_318,MTech,ECE,9.08,Selenium;Node.js;JavaScript;TensorFlow;Tableau,2,Data Analytics,Bangalore,selenium node js javascript tensorflow tableau,6
+S0319,Vijay_319,BTech,CSE,9.46,Java;Azure;CSS;JavaScript;Power BI,1,Data Analytics,Bangalore,java azure css javascript power bi,6
+S0320,Arun_320,BTech,AIML,8.26,Java;AWS;Scikit-learn;Node.js;Azure;Tableau,2,Full Stack,Hyderabad,java aws scikit learn node js azure tableau,8
+S0321,Priya_321,BTech,ECE,7.55,Git;Power BI;Node.js;Python;Selenium;Azure,2,DevOps,Mysore,git power bi node js python selenium azure,8
+S0322,Priya_322,BTech,IT,8.29,CSS;Java;C++;Scikit-learn,1,AI/ML,Mysore,css java c scikit learn,5
+S0323,Kiran_323,BE,AIML,9.53,Azure;MySQL;TensorFlow;Git,1,Full Stack,Chennai,azure mysql tensorflow git,4
+S0324,Asha_324,BE,ISE,8.44,AWS;SQL;REST API;JavaScript,2,AI/ML,Chennai,aws sql rest api javascript,5
+S0325,Akash_325,MTech,ECE,6.83,TensorFlow;MySQL;Pandas;Docker;Excel,3,Testing,Chennai,tensorflow mysql pandas docker excel,5
+S0326,Priya_326,MCA,ISE,8.7,Tableau;Deep Learning;Docker;Git,2,Data Analytics,Hyderabad,tableau deep learning docker git,5
+S0327,Akash_327,BE,EEE,9.63,REST API;AWS;Node.js;Java;Pandas,2,Full Stack,Mysore,rest api aws node js java pandas,7
+S0328,Arun_328,BE,IT,6.96,C++;Scikit-learn;Power BI;TensorFlow;Pandas;Django,0,Full Stack,Remote,c scikit learn power bi tensorflow pandas django,8
+S0329,Neha_329,MCA,IT,6.54,Scikit-learn;Git;C++;Power BI,2,Full Stack,Bangalore,scikit learn git c power bi,6
+S0330,Akash_330,BE,CSE,7.77,Excel;Pandas;Selenium;CSS;Tableau;Power BI,3,AI/ML,Pune,excel pandas selenium css tableau power bi,7
+S0331,Rohan_331,BTech,ISE,7.99,Deep Learning;Python;TensorFlow;Machine Learning,0,AI/ML,Chennai,deep learning python tensorflow machine learning,6
+S0332,Priya_332,MTech,ISE,8.92,Testing;C++;TensorFlow;Spring Boot;Linux;CSS,0,Frontend,Remote,testing c tensorflow spring boot linux css,7
+S0333,Priya_333,MTech,ISE,6.68,NumPy;Excel;Git;React;Docker,2,Testing,Chennai,numpy excel git react docker,5
+S0334,Sneha_334,BTech,CSE,6.66,React;Linux;CSS;MySQL;Java;Power BI,0,Frontend,Bangalore,react linux css mysql java power bi,7
+S0335,Sneha_335,MTech,ISE,6.82,Pandas;Django;Deep Learning;C++,3,Full Stack,Bangalore,pandas django deep learning c,5
+S0336,Sneha_336,MTech,IT,8.11,Machine Learning;C++;Django;React;Tableau;Pandas,2,Frontend,Chennai,machine learning c django react tableau pandas,7
+S0337,Priya_337,MTech,CSE,7.37,Machine Learning;Scikit-learn;Linux;Node.js;Java,1,Full Stack,Remote,machine learning scikit learn linux node js java,8
+S0338,Neha_338,BE,CSE,8.7,Excel;AWS;Node.js;Scikit-learn;React;Java,3,Full Stack,Mysore,excel aws node js scikit learn react java,8
+S0339,Ananya_339,MTech,ECE,9.41,Deep Learning;C++;Tableau;Testing;REST API,0,DevOps,Mysore,deep learning c tableau testing rest api,7
+S0340,Meera_340,BTech,CSE,9.63,Pandas;NumPy;Azure;MySQL;Java,3,AI/ML,Remote,pandas numpy azure mysql java,5
+S0341,Ananya_341,BTech,EEE,6.99,Machine Learning;TensorFlow;Docker;Azure;C++;Linux,3,DevOps,Pune,machine learning tensorflow docker azure c linux,7
+S0342,Meera_342,MCA,AIML,8.21,Azure;Git;Spring Boot;Node.js,3,AI/ML,Pune,azure git spring boot node js,6
+S0343,Priya_343,BTech,ECE,8.44,Selenium;SQL;Node.js;AWS,0,Full Stack,Chennai,selenium sql node js aws,5
+S0344,Meera_344,MCA,IT,7.37,CSS;Node.js;Spring Boot;Selenium;Java;Pandas,2,Frontend,Hyderabad,css node js spring boot selenium java pandas,8
+S0345,Rohan_345,MTech,CSE,7.81,Git;Scikit-learn;Java;Docker;CSS,2,Backend,Bangalore,git scikit learn java docker css,6
+S0346,Vijay_346,MCA,AIML,7.43,REST API;Git;Flask;SQL;Scikit-learn,1,Backend,Remote,rest api git flask sql scikit learn,7
+S0347,Kiran_347,MCA,AIML,8.91,Django;C++;NumPy;HTML;REST API;Excel,3,Full Stack,Mysore,django c numpy html rest api excel,7
+S0348,Vijay_348,BE,ECE,9.11,Deep Learning;Git;JavaScript;Tableau,1,Full Stack,Mysore,deep learning git javascript tableau,5
+S0349,Rohan_349,BE,ISE,7.14,Linux;Java;Scikit-learn;HTML,0,Backend,Remote,linux java scikit learn html,5
+S0350,Arun_350,MCA,AIML,9.22,Tableau;Django;SQL;Flask;Python;Scikit-learn,2,Frontend,Mysore,tableau django sql flask python scikit learn,7
+S0351,Kiran_351,BTech,IT,8.44,Power BI;Pandas;Linux;Testing;Machine Learning,0,Backend,Bangalore,power bi pandas linux testing machine learning,7
+S0352,Ananya_352,BE,ISE,9.32,REST API;Scikit-learn;Django;Flask,1,Backend,Remote,rest api scikit learn django flask,6
+S0353,Ananya_353,BE,EEE,6.53,Django;Pandas;Spring Boot;Azure,0,Data Analytics,Chennai,django pandas spring boot azure,5
+S0354,Rohan_354,MCA,EEE,9.69,Machine Learning;Excel;Tableau;Power BI;HTML;Selenium,1,Frontend,Chennai,machine learning excel tableau power bi html selenium,8
+S0355,Neha_355,MTech,ECE,6.84,Flask;Linux;Testing;Power BI;React;Django,2,Backend,Remote,flask linux testing power bi react django,7
+S0356,Rahul_356,MTech,CSE,7.61,Django;TensorFlow;REST API;Machine Learning;Git,2,Data Analytics,Hyderabad,django tensorflow rest api machine learning git,7
+S0357,Meera_357,BTech,CSE,9.16,Tableau;Flask;TensorFlow;Testing;MySQL;Docker,0,Testing,Pune,tableau flask tensorflow testing mysql docker,6
+S0358,Sneha_358,MCA,IT,7.84,Java;Node.js;Git;Testing;NumPy;TensorFlow,1,Testing,Mysore,java node js git testing numpy tensorflow,7
+S0359,Neha_359,MTech,EEE,7.68,REST API;Pandas;Linux;Flask;Testing,1,Backend,Bangalore,rest api pandas linux flask testing,6
+S0360,Kiran_360,BTech,EEE,7.35,AWS;Pandas;Flask;TensorFlow;Django;C++,1,Backend,Hyderabad,aws pandas flask tensorflow django c,6
+S0361,Akash_361,MCA,IT,9.1,Power BI;Machine Learning;Node.js;Deep Learning;HTML,0,Frontend,Bangalore,power bi machine learning node js deep learning html,9
+S0362,Neha_362,BE,IT,9.44,SQL;REST API;Flask;Tableau;JavaScript;Deep Learning,3,AI/ML,Hyderabad,sql rest api flask tableau javascript deep learning,8
+S0363,Priya_363,BTech,AIML,7.85,Testing;HTML;MySQL;TensorFlow;Git;Pandas,0,Frontend,Chennai,testing html mysql tensorflow git pandas,6
+S0364,Neha_364,BTech,AIML,8.59,HTML;Machine Learning;NumPy;AWS,1,DevOps,Hyderabad,html machine learning numpy aws,5
+S0365,Kiran_365,BE,ISE,8.53,Excel;Tableau;Selenium;CSS;Testing;Python,0,DevOps,Hyderabad,excel tableau selenium css testing python,6
+S0366,Akash_366,MCA,CSE,9.44,NumPy;Python;Flask;Testing;Django;Docker,1,Data Analytics,Remote,numpy python flask testing django docker,6
+S0367,Vijay_367,MCA,ISE,6.84,Node.js;Deep Learning;Pandas;C++;Java;Testing,2,Frontend,Remote,node js deep learning pandas c java testing,8
+S0368,Meera_368,MCA,IT,9.43,TensorFlow;Testing;CSS;Power BI,1,Data Analytics,Pune,tensorflow testing css power bi,5
+S0369,Asha_369,BTech,ISE,8.9,NumPy;Docker;Python;Node.js,1,AI/ML,Chennai,numpy docker python node js,5
+S0370,Akash_370,BE,IT,9.39,AWS;React;Spring Boot;Java;Flask,0,Testing,Bangalore,aws react spring boot java flask,6
+S0371,Asha_371,BE,IT,7.97,React;Machine Learning;CSS;Git,1,Data Analytics,Remote,react machine learning css git,5
+S0372,Neha_372,BE,AIML,7.89,Flask;JavaScript;Machine Learning;Spring Boot,1,Frontend,Bangalore,flask javascript machine learning spring boot,6
+S0373,Meera_373,BE,AIML,6.88,CSS;NumPy;Spring Boot;AWS,2,Full Stack,Mysore,css numpy spring boot aws,5
+S0374,Arun_374,MCA,EEE,7.85,Java;React;CSS;Selenium,1,Testing,Pune,java react css selenium,4
+S0375,Vijay_375,BTech,CSE,6.54,Selenium;SQL;Linux;Node.js,3,Data Analytics,Bangalore,selenium sql linux node js,5
+S0376,Meera_376,BE,EEE,8.89,Django;Scikit-learn;HTML;Deep Learning;Machine Learning,3,AI/ML,Bangalore,django scikit learn html deep learning machine learning,8
+S0377,Priya_377,BE,AIML,7.69,TensorFlow;Excel;Docker;SQL;Linux;AWS,0,AI/ML,Hyderabad,tensorflow excel docker sql linux aws,6
+S0378,Neha_378,BTech,AIML,7.68,Spring Boot;Machine Learning;Testing;Docker;C++,2,Full Stack,Chennai,spring boot machine learning testing docker c,7
+S0379,Priya_379,BE,IT,7.82,Machine Learning;Linux;Tableau;Git;REST API,3,Full Stack,Pune,machine learning linux tableau git rest api,7
+S0380,Neha_380,BTech,CSE,6.94,Java;REST API;Pandas;SQL;Excel;Node.js,3,Full Stack,Mysore,java rest api pandas sql excel node js,8
+S0381,Neha_381,MTech,ISE,8.52,Spring Boot;Python;REST API;Flask;Testing,1,Frontend,Pune,spring boot python rest api flask testing,7
+S0382,Rahul_382,MTech,IT,6.65,Django;TensorFlow;Python;Git;REST API,1,Testing,Chennai,django tensorflow python git rest api,6
+S0383,Meera_383,BE,IT,8.68,CSS;Power BI;Flask;Django,3,Data Analytics,Mysore,css power bi flask django,5
+S0384,Rohan_384,BE,CSE,8.62,JavaScript;REST API;CSS;Pandas,0,Full Stack,Pune,javascript rest api css pandas,5
+S0385,Vijay_385,BTech,AIML,9.7,JavaScript;Scikit-learn;React;Django,3,Frontend,Hyderabad,javascript scikit learn react django,5
+S0386,Rahul_386,MTech,IT,9.14,C++;REST API;CSS;HTML;TensorFlow,0,Frontend,Remote,c rest api css html tensorflow,6
+S0387,Neha_387,BE,CSE,7.83,React;Python;Linux;C++,2,DevOps,Mysore,react python linux c,4
+S0388,Arun_388,MTech,AIML,7.7,Linux;Scikit-learn;REST API;HTML,2,DevOps,Mysore,linux scikit learn rest api html,6
+S0389,Rohan_389,MTech,EEE,8.67,HTML;SQL;Testing;AWS;Flask;Scikit-learn,0,Backend,Chennai,html sql testing aws flask scikit learn,7
+S0390,Neha_390,MCA,ECE,8.22,SQL;Java;Pandas;CSS;MySQL;Git,3,AI/ML,Chennai,sql java pandas css mysql git,6
+S0391,Rohan_391,BTech,ISE,6.9,NumPy;HTML;Linux;Azure;Git,2,AI/ML,Pune,numpy html linux azure git,5
+S0392,Asha_392,BE,IT,8.01,JavaScript;MySQL;CSS;Python;Selenium;Docker,0,DevOps,Pune,javascript mysql css python selenium docker,6
+S0393,Rohan_393,MTech,ECE,9.08,Git;Node.js;Pandas;Docker,1,AI/ML,Pune,git node js pandas docker,5
+S0394,Neha_394,MCA,ECE,9.41,Spring Boot;Selenium;Git;AWS;Scikit-learn,2,Frontend,Chennai,spring boot selenium git aws scikit learn,7
+S0395,Sneha_395,MTech,ISE,6.96,Git;Testing;Docker;JavaScript;Deep Learning;Selenium,2,Testing,Remote,git testing docker javascript deep learning selenium,7
+S0396,Meera_396,BTech,ISE,7.19,Deep Learning;Flask;Power BI;Testing;MySQL;Git,1,DevOps,Mysore,deep learning flask power bi testing mysql git,8
+S0397,Akash_397,MCA,EEE,6.88,React;CSS;Node.js;Flask;Git,3,Testing,Remote,react css node js flask git,6
+S0398,Meera_398,MCA,IT,9.17,SQL;Python;Tableau;MySQL;Java;Flask,0,Data Analytics,Chennai,sql python tableau mysql java flask,6
+S0399,Priya_399,MCA,EEE,7.33,Git;Azure;Deep Learning;NumPy,0,Backend,Pune,git azure deep learning numpy,5
+S0400,Rahul_400,BTech,EEE,8.64,Scikit-learn;JavaScript;Azure;Git;Deep Learning,0,Frontend,Pune,scikit learn javascript azure git deep learning,7
+S0401,Ananya_401,MCA,ECE,6.68,Machine Learning;NumPy;Spring Boot;AWS;HTML;Scikit-learn,2,Full Stack,Mysore,machine learning numpy spring boot aws html scikit learn,9
+S0402,Meera_402,BTech,EEE,9.68,HTML;Pandas;Flask;C++;Docker,0,Frontend,Bangalore,html pandas flask c docker,5
+S0403,Ananya_403,MCA,ECE,7.37,Node.js;REST API;Machine Learning;Python,2,Frontend,Remote,node js rest api machine learning python,7
+S0404,Priya_404,BE,ISE,9.56,Java;AWS;Django;Spring Boot;Flask;Deep Learning,3,Full Stack,Mysore,java aws django spring boot flask deep learning,8
+S0405,Meera_405,MCA,CSE,9.09,JavaScript;Scikit-learn;Pandas;C++;Azure,1,Frontend,Mysore,javascript scikit learn pandas c azure,6
+S0406,Meera_406,MTech,CSE,7.65,Flask;TensorFlow;Power BI;Deep Learning,1,Full Stack,Mysore,flask tensorflow power bi deep learning,6
+S0407,Meera_407,MTech,ECE,9.22,Python;SQL;Flask;Power BI;HTML;Scikit-learn,1,AI/ML,Remote,python sql flask power bi html scikit learn,8
+S0408,Vijay_408,MTech,CSE,7.77,Docker;Deep Learning;Python;JavaScript;AWS;Power BI,3,Frontend,Bangalore,docker deep learning python javascript aws power bi,8
+S0409,Sneha_409,BTech,AIML,8.2,Pandas;AWS;React;Python,0,Data Analytics,Remote,pandas aws react python,4
+S0410,Neha_410,BTech,EEE,7.9,NumPy;React;Linux;Git,3,Testing,Bangalore,numpy react linux git,4
+S0411,Akash_411,BTech,CSE,8.02,Java;C++;Pandas;Azure;Machine Learning,0,DevOps,Hyderabad,java c pandas azure machine learning,6
+S0412,Sneha_412,MTech,IT,7.99,Excel;TensorFlow;Python;Tableau;Flask,0,DevOps,Bangalore,excel tensorflow python tableau flask,5
+S0413,Neha_413,BE,EEE,8.43,REST API;C++;Power BI;JavaScript;SQL;Deep Learning,2,DevOps,Bangalore,rest api c power bi javascript sql deep learning,9
+S0414,Sneha_414,MTech,IT,7.8,Python;CSS;Pandas;React;Scikit-learn;MySQL,3,Full Stack,Mysore,python css pandas react scikit learn mysql,7
+S0415,Sneha_415,BTech,AIML,8.74,Django;Power BI;Python;React;Linux;MySQL,0,AI/ML,Bangalore,django power bi python react linux mysql,7
+S0416,Rohan_416,MTech,ECE,8.31,Deep Learning;NumPy;Docker;Testing,2,Data Analytics,Pune,deep learning numpy docker testing,5
+S0417,Neha_417,BTech,ISE,7.11,Linux;Machine Learning;NumPy;SQL;Pandas;Flask,0,Full Stack,Mysore,linux machine learning numpy sql pandas flask,7
+S0418,Kiran_418,BE,AIML,8.72,SQL;NumPy;Docker;Node.js;CSS,2,Backend,Hyderabad,sql numpy docker node js css,6
+S0419,Neha_419,BTech,CSE,7.44,Testing;NumPy;TensorFlow;CSS,3,Backend,Mysore,testing numpy tensorflow css,4
+S0420,Neha_420,MCA,EEE,8.43,Node.js;Power BI;Azure;TensorFlow;Excel;Pandas,0,Backend,Hyderabad,node js power bi azure tensorflow excel pandas,8
+S0421,Arun_421,MTech,AIML,9.27,Flask;Docker;TensorFlow;Testing,3,Frontend,Pune,flask docker tensorflow testing,4
+S0422,Vijay_422,MCA,IT,8.32,Django;Spring Boot;C++;Linux,2,Full Stack,Hyderabad,django spring boot c linux,5
+S0423,Meera_423,BTech,AIML,8.92,C++;Docker;Selenium;Python;JavaScript;Django,0,Full Stack,Mysore,c docker selenium python javascript django,6
+S0424,Rohan_424,MTech,ECE,7.2,React;Machine Learning;Testing;CSS,1,Backend,Pune,react machine learning testing css,5
+S0425,Arun_425,MCA,ISE,8.03,C++;Tableau;Power BI;JavaScript;Python;Flask,1,Full Stack,Mysore,c tableau power bi javascript python flask,7
+S0426,Neha_426,BTech,ECE,6.96,Pandas;Node.js;Flask;REST API,1,Testing,Remote,pandas node js flask rest api,6
+S0427,Kiran_427,MCA,CSE,7.22,Scikit-learn;C++;Machine Learning;Power BI;Java,1,DevOps,Chennai,scikit learn c machine learning power bi java,8
+S0428,Ananya_428,MTech,IT,9.41,Django;TensorFlow;SQL;Git,2,Full Stack,Remote,django tensorflow sql git,4
+S0429,Sneha_429,BTech,IT,8.66,Node.js;Django;Testing;Linux;C++,2,Frontend,Hyderabad,node js django testing linux c,6
+S0430,Meera_430,MTech,AIML,9.2,CSS;Azure;Testing;Spring Boot;Python,1,Frontend,Hyderabad,css azure testing spring boot python,6
+S0431,Arun_431,BE,ECE,8.62,MySQL;Pandas;Power BI;Spring Boot,0,Testing,Hyderabad,mysql pandas power bi spring boot,6
+S0432,Ananya_432,MCA,EEE,6.87,CSS;Selenium;NumPy;Node.js;Pandas;Django,3,AI/ML,Hyderabad,css selenium numpy node js pandas django,7
+S0433,Asha_433,BTech,ECE,8.45,Django;JavaScript;Java;Testing,1,AI/ML,Hyderabad,django javascript java testing,4
+S0434,Sneha_434,BTech,ECE,9.66,Node.js;Django;Python;Docker;Linux;Flask,2,AI/ML,Hyderabad,node js django python docker linux flask,7
+S0435,Kiran_435,MTech,IT,7.06,Spring Boot;MySQL;Azure;Node.js;Linux,1,DevOps,Remote,spring boot mysql azure node js linux,7
+S0436,Meera_436,MCA,ISE,8.89,Selenium;HTML;Spring Boot;Node.js;C++,1,Frontend,Pune,selenium html spring boot node js c,7
+S0437,Priya_437,BE,CSE,7.17,Flask;Excel;Linux;MySQL;Spring Boot;SQL,1,Frontend,Mysore,flask excel linux mysql spring boot sql,7
+S0438,Rohan_438,BE,ECE,8.16,C++;CSS;Flask;MySQL,0,Full Stack,Remote,c css flask mysql,4
+S0439,Neha_439,MTech,ECE,7.89,Git;JavaScript;Excel;Scikit-learn,3,Full Stack,Pune,git javascript excel scikit learn,5
+S0440,Vijay_440,BE,IT,6.94,AWS;Scikit-learn;Selenium;REST API;C++,2,DevOps,Mysore,aws scikit learn selenium rest api c,7
+S0441,Ananya_441,MCA,ISE,6.52,Azure;Python;Node.js;JavaScript;SQL;Linux,0,Frontend,Remote,azure python node js javascript sql linux,7
+S0442,Arun_442,MCA,IT,7.7,Excel;Django;Node.js;Machine Learning,2,Full Stack,Mysore,excel django node js machine learning,6
+S0443,Ananya_443,MCA,ECE,7.41,Tableau;AWS;NumPy;Excel;React;Azure,3,Data Analytics,Chennai,tableau aws numpy excel react azure,6
+S0444,Meera_444,MTech,AIML,9.76,Power BI;AWS;Git;Tableau;Docker;MySQL,0,Testing,Hyderabad,power bi aws git tableau docker mysql,7
+S0445,Kiran_445,BTech,CSE,7.21,Azure;TensorFlow;React;Spring Boot;Git,0,Data Analytics,Pune,azure tensorflow react spring boot git,6
+S0446,Neha_446,BE,CSE,9.22,Selenium;Spring Boot;Excel;C++;Machine Learning,1,Backend,Bangalore,selenium spring boot excel c machine learning,7
+S0447,Rohan_447,BE,EEE,7.77,Spring Boot;Django;JavaScript;Deep Learning;Git,0,Full Stack,Hyderabad,spring boot django javascript deep learning git,7
+S0448,Neha_448,MTech,IT,6.54,Selenium;Azure;JavaScript;Deep Learning;NumPy;Java,1,DevOps,Hyderabad,selenium azure javascript deep learning numpy java,7
+S0449,Neha_449,BE,AIML,7.29,Pandas;C++;Machine Learning;AWS,3,Backend,Remote,pandas c machine learning aws,5
+S0450,Ananya_450,MTech,ECE,7.16,Docker;Git;C++;Selenium,0,DevOps,Chennai,docker git c selenium,4
+S0451,Akash_451,MCA,AIML,9.68,Scikit-learn;Spring Boot;NumPy;HTML;Selenium,3,DevOps,Bangalore,scikit learn spring boot numpy html selenium,7
+S0452,Sneha_452,BTech,IT,8.17,C++;JavaScript;Deep Learning;TensorFlow;SQL;Testing,2,DevOps,Mysore,c javascript deep learning tensorflow sql testing,7
+S0453,Sneha_453,MTech,IT,8.36,AWS;TensorFlow;HTML;Flask,3,DevOps,Bangalore,aws tensorflow html flask,4
+S0454,Kiran_454,BE,AIML,6.72,Azure;Scikit-learn;Flask;Git;Testing;TensorFlow,3,Backend,Mysore,azure scikit learn flask git testing tensorflow,7
+S0455,Meera_455,BE,EEE,9.25,Deep Learning;C++;Tableau;Flask,2,AI/ML,Mysore,deep learning c tableau flask,5
+S0456,Priya_456,MTech,AIML,7.67,Machine Learning;Pandas;Docker;Flask;NumPy;CSS,1,Data Analytics,Remote,machine learning pandas docker flask numpy css,7
+S0457,Arun_457,MCA,ISE,7.26,Linux;Spring Boot;Power BI;MySQL,0,AI/ML,Bangalore,linux spring boot power bi mysql,6
+S0458,Neha_458,MTech,ECE,6.52,Java;REST API;CSS;Power BI;Spring Boot;TensorFlow,3,DevOps,Chennai,java rest api css power bi spring boot tensorflow,9
+S0459,Kiran_459,BTech,ECE,7.42,AWS;Node.js;MySQL;Java,3,Frontend,Mysore,aws node js mysql java,5
+S0460,Asha_460,MCA,IT,9.34,HTML;SQL;Git;JavaScript,3,Backend,Remote,html sql git javascript,4
+S0461,Asha_461,BE,EEE,7.2,SQL;TensorFlow;Power BI;Spring Boot;Machine Learning;Pandas,2,Data Analytics,Chennai,sql tensorflow power bi spring boot machine learning pandas,9
+S0462,Kiran_462,MCA,AIML,7.11,NumPy;Excel;Git;AWS;Power BI,2,Full Stack,Pune,numpy excel git aws power bi,6
+S0463,Sneha_463,MTech,ISE,8.39,Flask;Scikit-learn;Linux;SQL;Docker;Machine Learning,1,DevOps,Pune,flask scikit learn linux sql docker machine learning,8
+S0464,Ananya_464,BTech,ISE,9.14,MySQL;CSS;Azure;Python;Pandas;Excel,3,Data Analytics,Remote,mysql css azure python pandas excel,6
+S0465,Meera_465,MCA,IT,7.49,REST API;Node.js;Java;Tableau;SQL;Git,1,AI/ML,Hyderabad,rest api node js java tableau sql git,8
+S0466,Sneha_466,MTech,EEE,6.82,TensorFlow;Machine Learning;Power BI;REST API;React;Azure,2,Backend,Bangalore,tensorflow machine learning power bi rest api react azure,9
+S0467,Ananya_467,BE,AIML,9.36,NumPy;Node.js;Testing;Django;Linux;React,1,Full Stack,Chennai,numpy node js testing django linux react,7
+S0468,Vijay_468,MCA,EEE,8.18,HTML;Testing;C++;Tableau;Spring Boot;Deep Learning,3,Testing,Hyderabad,html testing c tableau spring boot deep learning,8
+S0469,Priya_469,MCA,IT,8.58,Tableau;REST API;C++;Testing;Pandas;TensorFlow,1,Backend,Chennai,tableau rest api c testing pandas tensorflow,7
+S0470,Neha_470,MCA,EEE,7.38,Tableau;Machine Learning;HTML;AWS;Power BI;Docker,3,Frontend,Hyderabad,tableau machine learning html aws power bi docker,8
+S0471,Priya_471,BE,ISE,8.9,Machine Learning;Docker;Git;Testing;C++;NumPy,1,Frontend,Bangalore,machine learning docker git testing c numpy,7
+S0472,Rahul_472,BE,IT,8.31,AWS;Tableau;JavaScript;C++,0,Backend,Mysore,aws tableau javascript c,4
+S0473,Priya_473,BE,EEE,9.57,Deep Learning;Scikit-learn;Docker;HTML;Django,1,Data Analytics,Mysore,deep learning scikit learn docker html django,7
+S0474,Priya_474,BE,CSE,8.69,REST API;CSS;HTML;React;Selenium,2,DevOps,Pune,rest api css html react selenium,6
+S0475,Priya_475,BTech,ECE,8.47,Docker;Django;Node.js;Excel;JavaScript;Testing,2,Backend,Pune,docker django node js excel javascript testing,7
+S0476,Meera_476,BTech,CSE,7.96,Excel;Machine Learning;MySQL;Deep Learning;Python,0,DevOps,Hyderabad,excel machine learning mysql deep learning python,7
+S0477,Vijay_477,MCA,IT,8.27,Selenium;CSS;AWS;Testing;Deep Learning;Python,3,Full Stack,Chennai,selenium css aws testing deep learning python,7
+S0478,Rohan_478,BTech,CSE,8.31,Excel;Testing;React;Tableau,1,Data Analytics,Remote,excel testing react tableau,4
+S0479,Akash_479,MTech,IT,7.23,Excel;Django;Scikit-learn;JavaScript,2,Backend,Remote,excel django scikit learn javascript,5
+S0480,Akash_480,MCA,IT,7.12,Pandas;MySQL;Deep Learning;SQL,3,DevOps,Pune,pandas mysql deep learning sql,5
+S0481,Sneha_481,MTech,ISE,7.56,Java;React;Python;Pandas,0,Backend,Chennai,java react python pandas,4
+S0482,Priya_482,MTech,EEE,6.53,MySQL;Python;CSS;NumPy,2,Frontend,Chennai,mysql python css numpy,4
+S0483,Kiran_483,MCA,IT,8.8,TensorFlow;C++;Linux;AWS,1,AI/ML,Chennai,tensorflow c linux aws,4
+S0484,Ananya_484,BE,ECE,8.05,Testing;Linux;Machine Learning;Tableau,0,AI/ML,Remote,testing linux machine learning tableau,5
+S0485,Arun_485,MTech,IT,7.32,NumPy;HTML;Docker;AWS,0,DevOps,Remote,numpy html docker aws,4
+S0486,Arun_486,MTech,IT,8.75,Selenium;TensorFlow;Pandas;Django;Docker,0,Testing,Mysore,selenium tensorflow pandas django docker,5
+S0487,Meera_487,BE,AIML,8.09,NumPy;Power BI;Testing;Java;REST API,1,AI/ML,Hyderabad,numpy power bi testing java rest api,7
+S0488,Neha_488,MTech,AIML,6.55,Node.js;SQL;Tableau;Azure;Scikit-learn,0,AI/ML,Mysore,node js sql tableau azure scikit learn,7
+S0489,Akash_489,MTech,EEE,8.47,AWS;C++;Scikit-learn;Pandas;CSS,0,Testing,Mysore,aws c scikit learn pandas css,6
+S0490,Vijay_490,BE,CSE,7.67,Git;React;Azure;SQL,1,Frontend,Hyderabad,git react azure sql,4
+S0491,Vijay_491,MCA,IT,8.92,Git;Tableau;Power BI;Docker,1,Backend,Bangalore,git tableau power bi docker,5
+S0492,Kiran_492,MTech,ECE,7.47,CSS;NumPy;Node.js;Pandas;React;Power BI,2,Testing,Pune,css numpy node js pandas react power bi,8
+S0493,Sneha_493,BTech,CSE,8.25,Deep Learning;Linux;Machine Learning;React;Power BI,3,AI/ML,Remote,deep learning linux machine learning react power bi,8
+S0494,Meera_494,MTech,EEE,7.11,Spring Boot;REST API;Power BI;AWS,1,Backend,Remote,spring boot rest api power bi aws,7
+S0495,Rahul_495,MTech,ISE,8.23,AWS;React;MySQL;Spring Boot;Deep Learning,2,Frontend,Remote,aws react mysql spring boot deep learning,7
+S0496,Vijay_496,BE,CSE,8.23,Java;Linux;MySQL;Pandas,0,Data Analytics,Bangalore,java linux mysql pandas,4
+S0497,Kiran_497,BTech,CSE,6.6,Linux;Tableau;Flask;CSS;JavaScript;Spring Boot,2,AI/ML,Chennai,linux tableau flask css javascript spring boot,7
+S0498,Arun_498,BE,CSE,9.57,Django;CSS;Selenium;Testing,0,Frontend,Remote,django css selenium testing,4
+S0499,Asha_499,MCA,ECE,8.95,Linux;Power BI;Azure;Git;Java,2,DevOps,Bangalore,linux power bi azure git java,6
+S0500,Akash_500,BE,AIML,6.76,JavaScript;SQL;Docker;Scikit-learn,3,Data Analytics,Hyderabad,javascript sql docker scikit learn,5

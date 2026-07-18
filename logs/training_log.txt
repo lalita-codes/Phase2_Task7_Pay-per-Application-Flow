@@ -1,0 +1,44 @@
+2026-07-18 17:18:57,872 - INFO - Loaded dataset successfully: C:\Users\Lalita D\AppData\Local\Temp\pytest-of-Lalita D\pytest-0\test_load_student_dataset0\students.csv
+2026-07-18 17:18:57,878 - INFO - Loaded dataset successfully: C:\Users\Lalita D\AppData\Local\Temp\pytest-of-Lalita D\pytest-0\test_load_job_dataset0\jobs.csv
+2026-07-18 17:18:57,886 - INFO - Loaded dataset successfully: C:\Users\Lalita D\AppData\Local\Temp\pytest-of-Lalita D\pytest-0\test_load_application_dataset0\applications.csv
+2026-07-18 17:18:57,888 - ERROR - Dataset loading failed: File not found: data\not_available.csv
+2026-07-18 17:18:57,891 - ERROR - Dataset loading failed: No columns to parse from file
+2026-07-18 17:28:23,903 - INFO - Loaded dataset successfully: data\raw\students.csv
+2026-07-18 17:28:23,906 - INFO - Loaded dataset successfully: data\raw\jobs.csv
+2026-07-18 17:28:23,909 - INFO - Loaded dataset successfully: data\raw\applications.csv
+2026-07-18 17:28:23,913 - INFO - Student features created
+2026-07-18 17:28:23,914 - INFO - Job features created
+2026-07-18 17:28:23,927 - INFO - Matching dataset created: 1409 rows
+2026-07-18 17:28:23,947 - INFO - Processed datasets saved successfully
+2026-07-18 18:59:38,186 - INFO - Matching model saved successfully
+2026-07-18 19:17:42,081 - INFO - Matching model saved successfully
+2026-07-18 19:31:55,474 - INFO - Matching model saved successfully
+2026-07-18 19:39:43,370 - INFO - Matching model saved successfully
+2026-07-18 19:40:21,328 - INFO - Matching model saved successfully
+2026-07-18 19:53:59,975 - INFO - Matching model saved successfully
+2026-07-18 19:59:58,810 - INFO - Matching model saved successfully
+2026-07-18 20:25:29,020 - INFO - Matching model saved successfully
+2026-07-18 20:42:32,063 - INFO - Matching model saved successfully
+2026-07-18 20:55:01,310 - INFO - Matching model saved successfully
+2026-07-18 23:35:29,888 - INFO - Matching model saved successfully
+2026-07-19 00:21:45,456 - INFO - Matching model saved successfully
+2026-07-19 00:31:19,090 - INFO - Matching model saved successfully
+2026-07-19 00:34:19,265 - INFO - Matching model saved successfully
+2026-07-19 01:11:48,461 - INFO - Loaded dataset successfully: C:\Users\Lalita D\AppData\Local\Temp\pytest-of-Lalita D\pytest-1\test_load_student_dataset0\students.csv
+2026-07-19 01:11:48,469 - INFO - Loaded dataset successfully: C:\Users\Lalita D\AppData\Local\Temp\pytest-of-Lalita D\pytest-1\test_load_job_dataset0\jobs.csv
+2026-07-19 01:11:48,473 - INFO - Loaded dataset successfully: C:\Users\Lalita D\AppData\Local\Temp\pytest-of-Lalita D\pytest-1\test_load_application_dataset0\applications.csv
+2026-07-19 01:11:48,474 - ERROR - Dataset loading failed: File not found: data\not_available.csv
+2026-07-19 01:11:48,487 - ERROR - Dataset loading failed: No columns to parse from file
+2026-07-19 01:12:22,421 - INFO - Matching model saved successfully
+2026-07-19 01:19:28,400 - INFO - Loaded dataset successfully: C:\Users\Lalita D\AppData\Local\Temp\pytest-of-Lalita D\pytest-2\test_load_student_dataset0\students.csv
+2026-07-19 01:19:28,410 - INFO - Loaded dataset successfully: C:\Users\Lalita D\AppData\Local\Temp\pytest-of-Lalita D\pytest-2\test_load_job_dataset0\jobs.csv
+2026-07-19 01:19:28,414 - INFO - Loaded dataset successfully: C:\Users\Lalita D\AppData\Local\Temp\pytest-of-Lalita D\pytest-2\test_load_application_dataset0\applications.csv
+2026-07-19 01:19:28,416 - ERROR - Dataset loading failed: File not found: data\not_available.csv
+2026-07-19 01:19:28,419 - ERROR - Dataset loading failed: No columns to parse from file
+2026-07-19 01:19:51,786 - INFO - Matching model saved successfully
+2026-07-19 01:31:05,809 - INFO - Matching model saved successfully
+2026-07-19 01:38:10,169 - INFO - Loaded dataset successfully: C:\Users\Lalita D\AppData\Local\Temp\pytest-of-Lalita D\pytest-3\test_load_student_dataset0\students.csv
+2026-07-19 01:38:10,174 - INFO - Loaded dataset successfully: C:\Users\Lalita D\AppData\Local\Temp\pytest-of-Lalita D\pytest-3\test_load_job_dataset0\jobs.csv
+2026-07-19 01:38:10,181 - INFO - Loaded dataset successfully: C:\Users\Lalita D\AppData\Local\Temp\pytest-of-Lalita D\pytest-3\test_load_application_dataset0\applications.csv
+2026-07-19 01:38:10,183 - ERROR - Dataset loading failed: File not found: data\not_available.csv
+2026-07-19 01:38:10,190 - ERROR - Dataset loading failed: No columns to parse from file
